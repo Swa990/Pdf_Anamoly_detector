@@ -1,0 +1,9 @@
+
+streamlit
+pandas
+openpyxl
+PyMuPDF
+pdfplumber
+openai
+python-dotenv
+beautifulsoup4
