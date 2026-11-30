@@ -1,9 +1,9 @@
 {
-  "file": "/tmp/tmpqz60y8f5/page_1.pdf",
+  "file": "/tmp/tmpk6_1egeo/page_1.pdf",
   "validation_status": "no_significant_rule_findings",
-  "total_findings": 5,
+  "total_findings": 4,
   "severity_counts": {
-    "info": 5
+    "info": 4
   },
   "findings": [
     {
@@ -54,10 +54,10 @@
             "date": "",
             "modification_date": "",
             "position": [
-              "118.76",
-              "145.87",
-              "140.37",
-              "166.87"
+              "112.53",
+              "134.48",
+              "294.77",
+              "152.93"
             ],
             "flags": 4,
             "opacity": 1.0,
@@ -71,10 +71,10 @@
             "date": "",
             "modification_date": "",
             "position": [
-              "12.47",
-              "139.84",
-              "267.72",
-              "166.16"
+              "176.77",
+              "130.28",
+              "291.53",
+              "150.14"
             ],
             "flags": 4,
             "opacity": 1.0,
@@ -88,10 +88,10 @@
             "date": "",
             "modification_date": "",
             "position": [
-              "13.07",
-              "155.43",
-              "164.1",
-              "177.69"
+              "106.51",
+              "132.1",
+              "145.05",
+              "151.82"
             ],
             "flags": 4,
             "opacity": 1.0,
@@ -105,10 +105,10 @@
             "date": "",
             "modification_date": "",
             "position": [
-              "15.47",
-              "243.11",
-              "157.24",
-              "264.11"
+              "616.86",
+              "192.01",
+              "710.7",
+              "213.55"
             ],
             "flags": 4,
             "opacity": 1.0,
@@ -122,10 +122,10 @@
             "date": "",
             "modification_date": "",
             "position": [
-              "16.67",
-              "263.49",
-              "151.7",
-              "289.94"
+              "613.38",
+              "131.55",
+              "681.35",
+              "151.75"
             ],
             "flags": 4,
             "opacity": 1.0,
@@ -139,10 +139,10 @@
             "date": "",
             "modification_date": "",
             "position": [
-              "14.87",
-              "289.91",
-              "145.74",
-              "312.15"
+              "433.74",
+              "584.99",
+              "528.98",
+              "605.92"
             ],
             "flags": 4,
             "opacity": 1.0,
@@ -156,42 +156,14 @@
             "date": "",
             "modification_date": "",
             "position": [
-              "11.87",
-              "313.95",
-              "148.15",
-              "334.95"
+              "511.79",
+              "591.07",
+              "531.25",
+              "607.7"
             ],
             "flags": 4,
             "opacity": 1.0,
             "appearance_available": null
-          }
-        ]
-      }
-    },
-    {
-      "category": "text_overlap",
-      "severity": "info",
-      "message": "Overlapping text spans were detected. These may be caused by normal PDF text layout and require visual review.",
-      "evidence": {
-        "overlap_count": 1,
-        "overlapping_text": [
-          {
-            "page": 1,
-            "text_1": "Page  of",
-            "text_2": "1",
-            "position_1": [
-              "538.28",
-              "760.68",
-              "568.79",
-              "767.43"
-            ],
-            "position_2": [
-              "555.49",
-              "760.68",
-              "559.48",
-              "767.43"
-            ],
-            "overlap_ratio": 1.0
           }
         ]
       }

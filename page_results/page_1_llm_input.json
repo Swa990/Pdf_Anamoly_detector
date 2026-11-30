@@ -1,15 +1,15 @@
 {
   "document_information": {
     "document_type": "digital_pdf",
-    "file": "/tmp/tmpqz60y8f5/page_1.pdf",
+    "file": "/tmp/tmpk6_1egeo/page_1.pdf",
     "total_pages": 1,
     "pdf_version": "PDF 1.7",
     "is_encrypted": false
   },
   "overall_rule_based_status": "no_significant_rule_findings",
   "transaction_summary": {
-    "transaction_table_status": "not_present",
-    "transaction_table_detected": false,
+    "transaction_table_status": "empty",
+    "transaction_table_detected": true,
     "total_transactions": null,
     "total_credit": null,
     "total_debit": null,
@@ -41,10 +41,26 @@
         "extraction_status": "not_applicable",
         "balance_status": "not_applicable",
         "skipped_rows": 0,
-        "transaction_table_status": "not_present",
-        "transaction_table_detected": false,
-        "pages_with_transaction_tables": [],
-        "detected_tables": [],
+        "transaction_table_status": "empty",
+        "transaction_table_detected": true,
+        "pages_with_transaction_tables": [
+          1
+        ],
+        "detected_tables": [
+          {
+            "page_number": 1,
+            "table_number": 1,
+            "header": [
+              "Balance",
+              "Credit",
+              "Debit",
+              "Value Date",
+              "Description",
+              "Date"
+            ],
+            "row_count_after_header": 0
+          }
+        ],
         "parsed_transaction_count": 0,
         "unparsed_transaction_row_count": 0
       }
@@ -125,55 +141,27 @@
       "finding_count": 0,
       "observations": [],
       "metrics": {
-        "font_count": 3,
-        "font_size_count": 6,
-        "text_color_count": 4,
+        "font_count": 1,
+        "font_size_count": 4,
+        "text_color_count": 2,
         "rare_font_count": 0,
-        "financial_column_groups_checked": 0,
+        "financial_column_groups_checked": 6,
         "financial_amounts_with_same_row_font_mismatch": 0,
-        "font_resource_count": 3,
-        "embedded_font_resource_count": 3,
+        "font_resource_count": 1,
+        "embedded_font_resource_count": 1,
         "unembedded_font_resource_count": 0,
-        "subset_font_resource_count": 3
+        "subset_font_resource_count": 1
       }
     },
     "text_validation": {
       "checks_performed": [
         "Overlapping text span detection"
       ],
-      "status": "informational_findings",
-      "finding_count": 1,
-      "observations": [
-        {
-          "severity": "info",
-          "message": "Overlapping text spans were detected. These may be caused by normal PDF text layout and require visual review.",
-          "evidence": {
-            "overlap_count": 1,
-            "overlapping_text": [
-              {
-                "page": 1,
-                "text_1": "Page  of",
-                "text_2": "1",
-                "position_1": [
-                  "538.28",
-                  "760.68",
-                  "568.79",
-                  "767.43"
-                ],
-                "position_2": [
-                  "555.49",
-                  "760.68",
-                  "559.48",
-                  "767.43"
-                ],
-                "overlap_ratio": 1.0
-              }
-            ]
-          }
-        }
-      ],
+      "status": "no_significant_findings",
+      "finding_count": 0,
+      "observations": [],
       "metrics": {
-        "overlapping_text_count": 1
+        "overlapping_text_count": 0
       }
     },
     "annotation_validation": {
@@ -199,10 +187,10 @@
                 "date": "",
                 "modification_date": "",
                 "position": [
-                  "118.76",
-                  "145.87",
-                  "140.37",
-                  "166.87"
+                  "112.53",
+                  "134.48",
+                  "294.77",
+                  "152.93"
                 ],
                 "flags": 4,
                 "opacity": 1.0,
@@ -216,10 +204,10 @@
                 "date": "",
                 "modification_date": "",
                 "position": [
-                  "12.47",
-                  "139.84",
-                  "267.72",
-                  "166.16"
+                  "176.77",
+                  "130.28",
+                  "291.53",
+                  "150.14"
                 ],
                 "flags": 4,
                 "opacity": 1.0,
@@ -233,10 +221,10 @@
                 "date": "",
                 "modification_date": "",
                 "position": [
-                  "13.07",
-                  "155.43",
-                  "164.1",
-                  "177.69"
+                  "106.51",
+                  "132.1",
+                  "145.05",
+                  "151.82"
                 ],
                 "flags": 4,
                 "opacity": 1.0,
@@ -250,10 +238,10 @@
                 "date": "",
                 "modification_date": "",
                 "position": [
-                  "15.47",
-                  "243.11",
-                  "157.24",
-                  "264.11"
+                  "616.86",
+                  "192.01",
+                  "710.7",
+                  "213.55"
                 ],
                 "flags": 4,
                 "opacity": 1.0,
@@ -267,10 +255,10 @@
                 "date": "",
                 "modification_date": "",
                 "position": [
-                  "16.67",
-                  "263.49",
-                  "151.7",
-                  "289.94"
+                  "613.38",
+                  "131.55",
+                  "681.35",
+                  "151.75"
                 ],
                 "flags": 4,
                 "opacity": 1.0,
@@ -301,7 +289,7 @@
       "finding_count": 0,
       "observations": [],
       "metrics": {
-        "image_count": 6,
+        "image_count": 1,
         "large_image_coverage_findings": 0
       }
     },
@@ -320,8 +308,8 @@
         "page_dimensions": [
           {
             "page": 1,
-            "width": 595.28,
-            "height": 841.88,
+            "width": 755.0,
+            "height": 1200.0,
             "rotation": 0
           }
         ]
@@ -353,9 +341,9 @@
     }
   },
   "validation_summary": {
-    "total_findings": 5,
+    "total_findings": 4,
     "severity_counts": {
-      "info": 5
+      "info": 4
     }
   },
   "validation_findings": [
@@ -407,10 +395,10 @@
             "date": "",
             "modification_date": "",
             "position": [
-              "118.76",
-              "145.87",
-              "140.37",
-              "166.87"
+              "112.53",
+              "134.48",
+              "294.77",
+              "152.93"
             ],
             "flags": 4,
             "opacity": 1.0,
@@ -424,10 +412,10 @@
             "date": "",
             "modification_date": "",
             "position": [
-              "12.47",
-              "139.84",
-              "267.72",
-              "166.16"
+              "176.77",
+              "130.28",
+              "291.53",
+              "150.14"
             ],
             "flags": 4,
             "opacity": 1.0,
@@ -441,10 +429,10 @@
             "date": "",
             "modification_date": "",
             "position": [
-              "13.07",
-              "155.43",
-              "164.1",
-              "177.69"
+              "106.51",
+              "132.1",
+              "145.05",
+              "151.82"
             ],
             "flags": 4,
             "opacity": 1.0,
@@ -458,10 +446,10 @@
             "date": "",
             "modification_date": "",
             "position": [
-              "15.47",
-              "243.11",
-              "157.24",
-              "264.11"
+              "616.86",
+              "192.01",
+              "710.7",
+              "213.55"
             ],
             "flags": 4,
             "opacity": 1.0,
@@ -475,10 +463,10 @@
             "date": "",
             "modification_date": "",
             "position": [
-              "16.67",
-              "263.49",
-              "151.7",
-              "289.94"
+              "613.38",
+              "131.55",
+              "681.35",
+              "151.75"
             ],
             "flags": 4,
             "opacity": 1.0,
@@ -486,34 +474,6 @@
           },
           {
             "_remaining_items": 2
-          }
-        ]
-      }
-    },
-    {
-      "category": "text_overlap",
-      "severity": "info",
-      "message": "Overlapping text spans were detected. These may be caused by normal PDF text layout and require visual review.",
-      "evidence": {
-        "overlap_count": 1,
-        "overlapping_text": [
-          {
-            "page": 1,
-            "text_1": "Page  of",
-            "text_2": "1",
-            "position_1": [
-              "538.28",
-              "760.68",
-              "568.79",
-              "767.43"
-            ],
-            "position_2": [
-              "555.49",
-              "760.68",
-              "559.48",
-              "767.43"
-            ],
-            "overlap_ratio": 1.0
           }
         ]
       }

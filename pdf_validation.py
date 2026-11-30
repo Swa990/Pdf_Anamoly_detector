@@ -1626,6 +1626,7 @@ def validate_pdf(pdf_path, extraction=None):
 
 
 if __name__ == "__main__":
+    PDF_PATH = "/home/geogo/swati_workspace/Document_classifier/text_quality/EXTRACTION_CODE/statement.pdf"
     report, llm_input = validate_pdf(PDF_PATH)
     print("Validation completed.")
     print("Validation report:", OUTPUT_PATH)

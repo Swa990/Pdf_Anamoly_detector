@@ -1,5 +1,5 @@
 {
-    "file_name": "Wio Bank Statement Example - Multiple Currency.pdf",
+    "file_name": "2024 Bank Misr Statement.pdf",
     "document_type": "pdf",
     "classification_status": "ready_for_extraction",
     "status": "processed",
@@ -12,78 +12,454 @@
                 "document_type": "bank_statement",
                 "fields": [
                     {
-                        "label": "ACCOUNT HOLDER",
+                        "label": "Customer Name",
                         "value": ""
                     },
                     {
-                        "label": "ADDRESS",
-                        "value": "Burj Khalifa, Dubai, United Arab Emirates"
-                    },
-                    {
-                        "label": "STATEMENT PERIOD",
-                        "value": "FROM 01/04/2024 TO 30/04/2024"
-                    },
-                    {
-                        "label": "ACCOUNT IBAN",
+                        "label": "Address",
                         "value": ""
                     },
                     {
-                        "label": "CLOSING BALANCE",
-                        "value": "20,683.37 AED"
+                        "label": "Customer Id",
+                        "value": ""
                     },
                     {
-                        "label": "CLOSING BALANCE",
-                        "value": "22.76 GBP"
+                        "label": "Branch",
+                        "value": "Dubai Branch"
                     },
                     {
-                        "label": "CLOSING BALANCE",
-                        "value": "21.12 USD"
+                        "label": "Account Number",
+                        "value": ""
                     },
                     {
-                        "label": "CLOSING BALANCE",
-                        "value": "0 EUR"
-                    },
-                    {
-                        "label": "PAGE NUMBER",
-                        "value": "1 of 7"
+                        "label": "Account Currency",
+                        "value": "AED"
                     }
                 ],
                 "tables": [
                     {
-                        "title": "Summary of Accounts",
+                        "title": "",
                         "page": 1,
                         "columns": [
-                            "ACCOUNT IBAN",
-                            "CLOSING BALANCE"
+                            "Balance",
+                            "Credit",
+                            "Debit",
+                            "Value Date",
+                            "Description",
+                            "Date"
                         ],
                         "rows": [
                             [
+                                "29,177.40",
                                 "",
-                                "20,683.37 AED"
+                                "250.00",
+                                "29/04/2024",
+                                "Local Fund Transfer",
+                                "29/04/2024"
                             ],
                             [
+                                "29,172.40",
                                 "",
-                                "22.76 GBP"
+                                "5.00",
+                                "29/04/2024",
+                                "Transfer Charges",
+                                "29/04/2024"
                             ],
                             [
+                                "29,172.15",
                                 "",
-                                "21.12 USD"
+                                "0.25",
+                                "29/04/2024",
+                                "VAT",
+                                "29/04/2024"
                             ],
                             [
+                                "29,171.15",
                                 "",
-                                "0 EUR"
+                                "1.00",
+                                "29/04/2024",
+                                "Correspondant Charges",
+                                "29/04/2024"
+                            ],
+                            [
+                                "29,173.60",
+                                "2.45",
+                                "",
+                                "01/05/2024",
+                                "Credit Interest",
+                                "30/04/2024"
+                            ],
+                            [
+                                "7,373,173.60",
+                                "7,344,000.00",
+                                "",
+                                "17/05/2024",
+                                "Inward Transfer Credit",
+                                "17/05/2024"
+                            ],
+                            [
+                                "33,173.60",
+                                "",
+                                "7,340,000.00",
+                                "21/05/2024",
+                                "Debit Cheque Clearing",
+                                "21/05/2024"
+                            ],
+                            [
+                                "4,255,973.60",
+                                "4,222,800.00",
+                                "",
+                                "22/05/2024",
+                                "Inward Transfer Credit",
+                                "22/05/2024"
+                            ],
+                            [
+                                "35,473.60",
+                                "",
+                                "4,220,500.00",
+                                "23/05/2024",
+                                "Debit Cheque Clearing",
+                                "23/05/2024"
+                            ],
+                            [
+                                "35,705.91",
+                                "232.31",
+                                "",
+                                "01/06/2024",
+                                "Credit Interest",
+                                "31/05/2024"
+                            ],
+                            [
+                                "457,755.91",
+                                "422,050.00",
+                                "",
+                                "06/06/2024",
+                                "Inward Transfer Credit",
+                                "06/06/2024"
+                            ],
+                            [
+                                "85,255.91",
+                                "",
+                                "372,500.00",
+                                "06/06/2024",
+                                "Local Fund Transfer",
+                                "06/06/2024"
+                            ],
+                            [
+                                "85,250.91",
+                                "",
+                                "5.00",
+                                "06/06/2024",
+                                "Transfer Charges",
+                                "06/06/2024"
+                            ],
+                            [
+                                "85,250.66",
+                                "",
+                                "0.25",
+                                "06/06/2024",
+                                "VAT",
+                                "06/06/2024"
+                            ],
+                            [
+                                "3,585,250.66",
+                                "3,500,000.00",
+                                "",
+                                "10/06/2024",
+                                "Goods Bought or Sold-Incoming FTS-ETHOS L.L.C-FZ/REF/",
+                                "10/06/2024"
+                            ],
+                            [
+                                "85,250.66",
+                                "",
+                                "3,500,000.00",
+                                "11/06/2024",
+                                "Inward Transfer Debit",
+                                "11/06/2024"
+                            ],
+                            [
+                                "2,016,722.66",
+                                "1,931,472.00",
+                                "",
+                                "13/06/2024",
+                                "Inward Transfer Credit",
+                                "13/06/2024"
+                            ],
+                            [
+                                "1,946,722.66",
+                                "",
+                                "70,000.00",
+                                "27/06/2024",
+                                "cheque Withdrawal",
+                                "27/06/2024"
+                            ],
+                            [
+                                "1,947,002.50",
+                                "279.84",
+                                "",
+                                "01/07/2024",
+                                "Credit Interest",
+                                "29/06/2024"
+                            ],
+                            [
+                                "1,740,002.50",
+                                "",
+                                "207,000.00",
+                                "01/07/2024",
+                                "Local Fund Transfer",
+                                "01/07/2024"
+                            ],
+                            [
+                                "1,739,997.50",
+                                "",
+                                "5.00",
+                                "01/07/2024",
+                                "Transfer Charges",
+                                "01/07/2024"
+                            ],
+                            [
+                                "1,739,997.25",
+                                "",
+                                "0.25",
+                                "01/07/2024",
+                                "VAT",
+                                "01/07/2024"
+                            ],
+                            [
+                                "1,248,817.25",
+                                "",
+                                "491,180.00",
+                                "01/07/2024",
+                                "Inward Transfer Debit",
+                                "01/07/2024"
+                            ],
+                            [
+                                "1,248,792.25",
+                                "",
+                                "25.00",
+                                "03/07/2024",
+                                "Cheque Book Request",
+                                "03/07/2024"
+                            ],
+                            [
+                                "1,248,791.00",
+                                "",
+                                "1.25",
+                                "03/07/2024",
+                                "VAT",
+                                "03/07/2024"
+                            ],
+                            [
+                                "1,170,491.00",
+                                "",
+                                "78,300.00",
+                                "03/07/2024",
+                                "cheque Withdrawal",
+                                "03/07/2024"
+                            ],
+                            [
+                                "1,886,141.00",
+                                "715,650.00",
+                                "",
+                                "03/07/2024",
+                                "Inward Transfer Credit",
+                                "03/07/2024"
+                            ],
+                            [
+                                "1,605,019.00",
+                                "",
+                                "281,122.00",
+                                "03/07/2024",
+                                "Inward Transfer Debit",
+                                "03/07/2024"
+                            ],
+                            [
+                                "7,905,019.00",
+                                "6,300,000.00",
+                                "",
+                                "05/07/2024",
+                                "Inward Transfer Credit",
+                                "05/07/2024"
+                            ],
+                            [
+                                "7,815,019.00",
+                                "",
+                                "90,000.00",
+                                "08/07/2024",
+                                "Local Fund Transfer",
+                                "08/07/2024"
+                            ],
+                            [
+                                "7,815,014.00",
+                                "",
+                                "5.00",
+                                "08/07/2024",
+                                "Transfer Charges",
+                                "08/07/2024"
+                            ],
+                            [
+                                "7,815,013.75",
+                                "",
+                                "0.25",
+                                "08/07/2024",
+                                "VAT",
+                                "08/07/2024"
+                            ],
+                            [
+                                "7,345,657.75",
+                                "",
+                                "469,356.00",
+                                "09/07/2024",
+                                "Inward Transfer Debit",
+                                "09/07/2024"
+                            ],
+                            [
+                                "7,345,537.75",
+                                "",
+                                "120.00",
+                                "10/07/2024",
+                                "Correspondant Charges",
+                                "10/07/2024"
+                            ],
+                            [
+                                "1,361,287.75",
+                                "5,984,250.00",
+                                "",
+                                "10/07/2024",
+                                "Outgoing Transfer",
+                                "10/07/2024"
+                            ],
+                            [
+                                "1,361,187.75",
+                                "",
+                                "100.00",
+                                "10/07/2024",
+                                "Transfer Charges",
+                                "10/07/2024"
+                            ],
+                            [
+                                "1,361,182.75",
+                                "",
+                                "5.00",
+                                "10/07/2024",
+                                "VAT",
+                                "10/07/2024"
+                            ],
+                            [
+                                "1,136,182.75",
+                                "",
+                                "225,000.00",
+                                "11/07/2024",
+                                "Local Fund Transfer",
+                                "11/07/2024"
+                            ],
+                            [
+                                "1,136,177.75",
+                                "",
+                                "5.00",
+                                "11/07/2024",
+                                "Transfer Charges",
+                                "11/07/2024"
+                            ],
+                            [
+                                "1,136,177.50",
+                                "",
+                                "0.25",
+                                "11/07/2024",
+                                "VAT",
+                                "11/07/2024"
+                            ],
+                            [
+                                "774,177.50",
+                                "",
+                                "362,000.00",
+                                "12/07/2024",
+                                "Local Fund Transfer",
+                                "12/07/2024"
+                            ],
+                            [
+                                "774,172.50",
+                                "",
+                                "5.00",
+                                "12/07/2024",
+                                "Transfer Charges",
+                                "12/07/2024"
+                            ],
+                            [
+                                "774,172.25",
+                                "",
+                                "0.25",
+                                "12/07/2024",
+                                "VAT",
+                                "12/07/2024"
+                            ],
+                            [
+                                "1,773,036.25",
+                                "998,864.00",
+                                "",
+                                "17/07/2024",
+                                "Inward Transfer Credit",
+                                "17/07/2024"
+                            ],
+                            [
+                                "1,772,916.25",
+                                "",
+                                "120.00",
+                                "19/07/2024",
+                                "Correspondant Charges",
+                                "19/07/2024"
+                            ],
+                            [
+                                "766,881.55",
+                                "",
+                                "1,006,034.70",
+                                "19/07/2024",
+                                "Outgoing Transfer",
+                                "19/07/2024"
+                            ],
+                            [
+                                "766,781.55",
+                                "",
+                                "100.00",
+                                "19/07/2024",
+                                "Transfer Charges",
+                                "19/07/2024"
+                            ],
+                            [
+                                "766,776.55",
+                                "",
+                                "5.00",
+                                "19/07/2024",
+                                "VAT",
+                                "19/07/2024"
+                            ],
+                            [
+                                "1,256,776.55",
+                                "490,000.00",
+                                "",
+                                "22/07/2024",
+                                "Outward Clearing",
+                                "22/07/2024"
+                            ],
+                            [
+                                "1,256,771.55",
+                                "",
+                                "5.00",
+                                "22/07/2024",
+                                "Outward cheque Clearing Charges",
+                                "22/07/2024"
                             ]
                         ]
                     }
                 ],
-                "other_text": "Please review this account statement and notify the Bank of any discrepancy within thirty (30) days of receiving it, failing which the account statement shall be deemed to be correct (subject to the Bank's right to rectify any error) and accepted by you\n\n(( ﻳﻮﻣ ً ﺎ ﻣﻦ ﺍﺳﺘﻼﻣﻪ ، ﻭﺇﻻ ﺳﻴﺘﻢ ﺍﻋﺘﺒﺎﺭ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﺻﺤﻴﺤ ً ﺎ )ﻋﻠﻰ ﺍﻥ ﻳﺤﺘﻔﻆ ﺍﻟﺒﻨﻚ ﺑﺤﻘﻪ ﻓﻲ ﺗﺼﺤﻴﺢ ﺃﻱ ﺧﻄﺄ30) ﺍﻟﺮﺟﺎﺀ ﻣﺮﺍﺟﻌﺔ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﻫﺬﺍ ﻭﺇﺑﻼﻍ ﺍﻟﺒﻨﻚ ﺑﺄﻱ ﺍﺧﺘﻼﻑ ﺧﻼﻝ ﺛﻼﺛﻴﻦ ﻭﻣﻘﺒﻮﻟ ً ﺎ ﻣﻦ ﻗﺒﻠﻚ.\n\nThis is a digital stamp and does not require signature.\n\n© 2024 Wio Bank PJSC, PO Box 112437, Abu Dhabi\nWio Bank Standard Terms and Conditions are applicable\n\n، ﺃﺑﻮﻇﺒﻲ112437 ﻭﻳﻮ ﺑﻨﻚ ﺵ. ﻡ. ﻉ. ، ﺹ.ﺏ\nﺗﻨﻄﺒﻖ ﺷﺮﻭﻁ ﻭﺃﺣﻜﺎﻡ ﻭﺑﻨﻚ ﺍﻟﻘﻴﺎﺳﻴﺔ"
+                "other_text": "BANQUE MISR, كشف حساب, STATEMENT OF ACCOUNT"
             },
             "validation_summary": {
-                "file": "/tmp/tmpqz60y8f5/page_1.pdf",
+                "file": "/tmp/tmpk6_1egeo/page_1.pdf",
                 "validation_status": "no_significant_rule_findings",
-                "total_findings": 5,
+                "total_findings": 4,
                 "severity_counts": {
-                    "info": 5
+                    "info": 4
                 },
                 "findings": [
                     {
@@ -134,10 +510,10 @@
                                     "date": "",
                                     "modification_date": "",
                                     "position": [
-                                        "118.76",
-                                        "145.87",
-                                        "140.37",
-                                        "166.87"
+                                        "112.53",
+                                        "134.48",
+                                        "294.77",
+                                        "152.93"
                                     ],
                                     "flags": 4,
                                     "opacity": 1.0,
@@ -151,10 +527,10 @@
                                     "date": "",
                                     "modification_date": "",
                                     "position": [
-                                        "12.47",
-                                        "139.84",
-                                        "267.72",
-                                        "166.16"
+                                        "176.77",
+                                        "130.28",
+                                        "291.53",
+                                        "150.14"
                                     ],
                                     "flags": 4,
                                     "opacity": 1.0,
@@ -168,10 +544,10 @@
                                     "date": "",
                                     "modification_date": "",
                                     "position": [
-                                        "13.07",
-                                        "155.43",
-                                        "164.1",
-                                        "177.69"
+                                        "106.51",
+                                        "132.1",
+                                        "145.05",
+                                        "151.82"
                                     ],
                                     "flags": 4,
                                     "opacity": 1.0,
@@ -185,10 +561,10 @@
                                     "date": "",
                                     "modification_date": "",
                                     "position": [
-                                        "15.47",
-                                        "243.11",
-                                        "157.24",
-                                        "264.11"
+                                        "616.86",
+                                        "192.01",
+                                        "710.7",
+                                        "213.55"
                                     ],
                                     "flags": 4,
                                     "opacity": 1.0,
@@ -202,10 +578,10 @@
                                     "date": "",
                                     "modification_date": "",
                                     "position": [
-                                        "16.67",
-                                        "263.49",
-                                        "151.7",
-                                        "289.94"
+                                        "613.38",
+                                        "131.55",
+                                        "681.35",
+                                        "151.75"
                                     ],
                                     "flags": 4,
                                     "opacity": 1.0,
@@ -219,10 +595,10 @@
                                     "date": "",
                                     "modification_date": "",
                                     "position": [
-                                        "14.87",
-                                        "289.91",
-                                        "145.74",
-                                        "312.15"
+                                        "433.74",
+                                        "584.99",
+                                        "528.98",
+                                        "605.92"
                                     ],
                                     "flags": 4,
                                     "opacity": 1.0,
@@ -236,42 +612,14 @@
                                     "date": "",
                                     "modification_date": "",
                                     "position": [
-                                        "11.87",
-                                        "313.95",
-                                        "148.15",
-                                        "334.95"
+                                        "511.79",
+                                        "591.07",
+                                        "531.25",
+                                        "607.7"
                                     ],
                                     "flags": 4,
                                     "opacity": 1.0,
                                     "appearance_available": null
-                                }
-                            ]
-                        }
-                    },
-                    {
-                        "category": "text_overlap",
-                        "severity": "info",
-                        "message": "Overlapping text spans were detected. These may be caused by normal PDF text layout and require visual review.",
-                        "evidence": {
-                            "overlap_count": 1,
-                            "overlapping_text": [
-                                {
-                                    "page": 1,
-                                    "text_1": "Page  of",
-                                    "text_2": "1",
-                                    "position_1": [
-                                        "538.28",
-                                        "760.68",
-                                        "568.79",
-                                        "767.43"
-                                    ],
-                                    "position_2": [
-                                        "555.49",
-                                        "760.68",
-                                        "559.48",
-                                        "767.43"
-                                    ],
-                                    "overlap_ratio": 1.0
                                 }
                             ]
                         }
@@ -280,2326 +628,426 @@
             },
             "final_assessment": {
                 "status": "no_significant_anomaly_detected",
-                "assessment": "The document analysis found no significant anomalies. Transaction validation could not be performed as no transaction table was detected in the document. Metadata validation revealed informational findings: missing PDF producer, creator, creation date, and modification date. Font validation showed no significant findings with 3 fonts used and no font mismatches. Text validation detected 1 overlapping text span (likely normal layout). Annotation validation detected 7 ink annotations, but their significance cannot be determined without visual inspection. Image validation found 6 embedded images with no coverage concerns. Document structure and embedded file validations passed. All findings are informational or require visual review, none constitute significant anomalies.",
-                "recommendations": []
-            }
-        },
-        {
-            "page_number": 2,
-            "page_type": "pdf_page",
-            "extraction": {
-                "page": 2,
-                "document_type": "bank_statement",
-                "fields": [
-                    {
-                        "label": "ACCOUNT HOLDER NAME",
-                        "value": ""
-                    },
-                    {
-                        "label": "ACCOUNT TYPE",
-                        "value": "Current"
-                    },
-                    {
-                        "label": "CURRENCY",
-                        "value": "AED"
-                    },
-                    {
-                        "label": "ACCOUNT NAME",
-                        "value": ""
-                    },
-                    {
-                        "label": "ACCOUNT NUMBER",
-                        "value": ""
-                    },
-                    {
-                        "label": "IBAN",
-                        "value": ""
-                    },
-                    {
-                        "label": "OPENING BALANCE",
-                        "value": "42,966.41"
-                    },
-                    {
-                        "label": "CLOSING BALANCE",
-                        "value": "20,683.37"
-                    },
-                    {
-                        "label": "Period",
-                        "value": "FROM 01/04/2024 TO 30/04/2024"
-                    },
-                    {
-                        "label": "Address",
-                        "value": "Dubai, United Arab Emirates"
-                    }
-                ],
-                "tables": [
-                    {
-                        "title": "",
-                        "page": 2,
-                        "columns": [
-                            "Date",
-                            "Ref. Number",
-                            "Description",
-                            "Amount (Incl. VAT)",
-                            "Balance (AED)"
-                        ],
-                        "rows": [
-                            [
-                                "01/04/2024",
-                                "P012470803",
-                                "Salary_transfer transaction",
-                                "-42,000",
-                                "966.41"
-                            ],
-                            [
-                                "02/04/2024",
-                                "P112593077",
-                                "To OBC DOWNTOWN BUSINESS CENTER LLC",
-                                "-167.48",
-                                "798.93"
-                            ],
-                            [
-                                "02/04/2024",
-                                "P112593403",
-                                "USD to AED",
-                                "2,099.99",
-                                "2,898.92"
-                            ],
-                            [
-                                "02/04/2024",
-                                "P112593555",
-                                "To SUFYAN TAWFIQ SUFYAN ABU AL SOUD",
-                                "-2,867",
-                                "31.92"
-                            ],
-                            [
-                                "04/04/2024",
-                                "P012882696",
-                                "From Efroyim Hecht",
-                                "90,000",
-                                "90,031.92"
-                            ],
-                            [
-                                "04/04/2024",
-                                "P212863754",
-                                "AED to USD",
-                                "-18,365",
-                                "71,666.92"
-                            ],
-                            [
-                                "04/04/2024",
-                                "P012889845",
-                                "AED to USD",
-                                "-22,038",
-                                "49,628.92"
-                            ],
-                            [
-                                "08/04/2024",
-                                "P213250445",
-                                "AED to USD",
-                                "-22,000",
-                                "27,628.92"
-                            ],
-                            [
-                                "10/04/2024",
-                                "P213028150",
-                                "St regis bal harbour",
-                                "-16,988.52",
-                                "10,640.4"
-                            ],
-                            [
-                                "10/04/2024",
-                                "P213459009",
-                                "Foreign exchange transaction fee",
-                                "-339.77",
-                                "10,300.63"
-                            ],
-                            [
-                                "15/04/2024",
-                                "P213545344",
-                                "Ionos cloud ltd",
-                                "-112.32",
-                                "10,188.31"
-                            ],
-                            [
-                                "15/04/2024",
-                                "P213797622",
-                                "Foreign exchange transaction fee",
-                                "-2.24",
-                                "10,186.07"
-                            ],
-                            [
-                                "16/04/2024",
-                                "P113956571",
-                                "From HW CAPITAL INVESTMENTS SPV LIMITED",
-                                "69,973.75",
-                                "80,159.82"
-                            ],
-                            [
-                                "16/04/2024",
-                                "P013992801",
-                                "AED to USD",
-                                "-62,441",
-                                "17,718.82"
-                            ],
-                            [
-                                "18/04/2024",
-                                "P114183344",
-                                "From HW CAPITAL INVESTMENTS SPV LIMITED",
-                                "150,000",
-                                "167,718.82"
-                            ]
-                        ]
-                    }
-                ],
-                "other_text": "Please review this account statement and notify the Bank of any discrepancy within thirty (30) days of receiving it, failing which the account statement shall be deemed to be correct (subject to the Bank's right to rectify any error) and accepted by you\n(( ﻳﻮﻣ ً ﺎ ﻣﻦ ﺍﺳﺘﻼﻣﻪ ، ﻭﺇﻻ ﺳﻴﺘﻢ ﺍﻋﺘﺒﺎﺭ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﺻﺤﻴﺤ ً ﺎ )ﻋﻠﻰ ﺍﻥ ﻳﺤﺘﻔﻆ ﺍﻟﺒﻨﻚ ﺑﺤﻘﻪ ﻓﻲ ﺗﺼﺤﻴﺢ ﺃﻱ ﺧﻄﺄ30) ﺍﻟﺮﺟﺎﺀ ﻣﺮﺍﺟﻌﺔ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﻫﺬﺍ ﻭﺇﺑﻼﻍ ﺍﻟﺒﻨﻚ ﺑﺄﻱ ﺍﺧﺘﻼﻑ ﺧﻼﻝ ﺛﻼﺛﻴﻦ\nﻭﻣﻘﺒﻮﻟ ً ﺎ ﻣﻦ ﻗﺒﻠﻚ.\nPage 2 of 7\nThis is a digital stamp and does not require signature.\n© 2024 Wio Bank PJSC, PO Box 112437, Abu Dhabi\nWio Bank Standard Terms and Conditions are applicable\n، ﺃﺑﻮﻇﺒﻲ112437 ﻭﻳﻮ ﺑﻨﻚ ﺵ. ﻡ. ﻉ. ، ﺹ.ﺏ\nﺗﻨﻄﺒﻖ ﺷﺮﻭﻁ ﻭﺃﺣﻜﺎﻡ ﻭﺑﻨﻚ ﺍﻟﻘﻴﺎﺳﻴﺔ"
-            },
-            "validation_summary": {
-                "file": "/tmp/tmpqz60y8f5/page_2.pdf",
-                "validation_status": "no_significant_rule_findings",
-                "total_findings": 5,
-                "severity_counts": {
-                    "info": 5
-                },
-                "findings": [
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF producer information is missing",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF creation date is missing or unreadable",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF modification date is missing or unreadable",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "annotations",
-                        "severity": "info",
-                        "message": "PDF annotations were detected. Their actual appearance should be reviewed.",
-                        "evidence": {
-                            "count": 11,
-                            "annotations": [
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "13.07",
-                                        "167.46",
-                                        "167.71",
-                                        "189.71"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "14.27",
-                                        "176.46",
-                                        "172.27",
-                                        "199.9"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "12.47",
-                                        "190.89",
-                                        "174.65",
-                                        "211.89"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "14.26",
-                                        "202.86",
-                                        "75.51",
-                                        "225.1"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "316.34",
-                                        "149.45",
-                                        "447.8",
-                                        "172.29"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "316.32",
-                                        "134.47",
-                                        "390.78",
-                                        "157.92"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "319.34",
-                                        "120.64",
-                                        "418.97",
-                                        "144.09"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "314.54",
-                                        "188.47",
-                                        "577.49",
-                                        "213.72"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "314.54",
-                                        "207.7",
-                                        "350.5",
-                                        "228.7"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "317.54",
-                                        "226.41",
-                                        "378.31",
-                                        "248.52"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "_remaining_items": 1
-                                }
-                            ]
-                        }
-                    },
-                    {
-                        "category": "text_overlap",
-                        "severity": "info",
-                        "message": "Overlapping text spans were detected. These may be caused by normal PDF text layout and require visual review.",
-                        "evidence": {
-                            "overlap_count": 1,
-                            "overlapping_text": [
-                                {
-                                    "page": 1,
-                                    "text_1": "Page  of",
-                                    "text_2": "2",
-                                    "position_1": [
-                                        "538.28",
-                                        "760.68",
-                                        "568.79",
-                                        "767.43"
-                                    ],
-                                    "position_2": [
-                                        "555.49",
-                                        "760.68",
-                                        "559.48",
-                                        "767.43"
-                                    ],
-                                    "overlap_ratio": 1.0
-                                }
-                            ]
-                        }
-                    }
-                ]
-            },
-            "final_assessment": {
-                "status": "no_significant_anomaly_detected",
-                "assessment": "The document analysis found no significant anomalies. Transaction validation could not be performed as no transaction table was detected in the document. Metadata validation revealed informational findings: missing PDF producer, creator, creation date, and modification date. Font validation showed no significant findings with 3 fonts used and no financial amount font mismatches. Text validation detected 1 overlapping text span (likely normal layout for page numbering). Annotation validation detected 11 ink annotations, but their significance cannot be determined without visual inspection. Image validation found 5 embedded images with no coverage concerns. Document structure and embedded file validations passed with no findings. Signature validation could not verify cryptographic signatures as no signature fields were detected. All findings are informational or require visual review.",
-                "recommendations": []
-            }
-        },
-        {
-            "page_number": 3,
-            "page_type": "pdf_page",
-            "extraction": {
-                "page": 3,
-                "document_type": "bank_statement",
-                "fields": [
-                    {
-                        "label": "ACCOUNT TYPE",
-                        "value": "Current"
-                    },
-                    {
-                        "label": "BANK NAME",
-                        "value": "Wio Bank PJSC"
-                    },
-                    {
-                        "label": "ADDRESS",
-                        "value": "PO Box 112437, Abu Dhabi"
-                    },
-                    {
-                        "label": "PAGE NUMBER",
-                        "value": "3 of 7"
-                    }
-                ],
-                "tables": [
-                    {
-                        "title": "",
-                        "page": 3,
-                        "columns": [
-                            "Date",
-                            "Ref. Number",
-                            "Description",
-                            "Amount (Incl. VAT)",
-                            "Balance (AED)"
-                        ],
-                        "rows": [
-                            [
-                                "18/04/2024",
-                                "P214215959",
-                                "To Efroyim Hecht",
-                                "-65,000",
-                                "102,718.82"
-                            ],
-                            [
-                                "20/04/2024",
-                                "P213977612",
-                                "Ionos cloud ltd",
-                                "-6.89",
-                                "102,711.93"
-                            ],
-                            [
-                                "20/04/2024",
-                                "P214339851",
-                                "Foreign exchange transaction fee",
-                                "-0.13",
-                                "102,711.8"
-                            ],
-                            [
-                                "21/04/2024",
-                                "P214488002",
-                                "AED to USD",
-                                "-18,365",
-                                "84,346.8"
-                            ],
-                            [
-                                "24/04/2024",
-                                "P114739249",
-                                "Subscription fee for Apr 2024",
-                                "-249",
-                                "84,097.8"
-                            ],
-                            [
-                                "25/04/2024",
-                                "P114948926",
-                                "To Efroyim Hecht",
-                                "-40,000",
-                                "44,097.8"
-                            ],
-                            [
-                                "26/04/2024",
-                                "P114992532",
-                                "AED to GBP",
-                                "-23,311.75",
-                                "20,786.05"
-                            ],
-                            [
-                                "26/04/2024",
-                                "P215048512",
-                                "AED to GBP",
-                                "-102.68",
-                                "20,683.37"
-                            ]
-                        ]
-                    }
-                ],
-                "other_text": "Please review this account statement and notify the Bank of any discrepancy within thirty (30) days of receiving it, failing which the account statement shall be deemed to be correct (subject to the Bank's right to rectify any error) and accepted by you\n\n(( ﻳﻮﻣ ً ﺎ ﻣﻦ ﺍﺳﺘﻼﻣﻪ ، ﻭﺇﻻ ﺳﻴﺘﻢ ﺍﻋﺘﺒﺎﺭ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﺻﺤﻴﺤ ً ﺎ )ﻋﻠﻰ ﺍﻥ ﻳﺤﺘﻔﻆ ﺍﻟﺒﻨﻚ ﺑﺤﻘﻪ ﻓﻲ ﺗﺼﺤﻴﺢ ﺃﻱ ﺧﻄﺄ30) ﺍﻟﺮﺟﺎﺀ ﻣﺮﺍﺟﻌﺔ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﻫﺬﺍ ﻭﺇﺑﻼﻍ ﺍﻟﺒﻨﻚ ﺑﺄﻱ ﺍﺧﺘﻼﻑ ﺧﻼﻝ ﺛﻼﺛﻴﻦ\n\nﻭﻣﻘﺒﻮﻟ ً ﺎ ﻣﻦ ﻗﺒﻠﻚ.\n\nThis is a digital stamp and does not require signature.\n\n© 2024 Wio Bank PJSC, PO Box 112437, Abu Dhabi\nWio Bank Standard Terms and Conditions are applicable\n\n، ﺃﺑﻮﻇﺒﻲ112437 ﻭﻳﻮ ﺑﻨﻚ ﺵ. ﻡ. ﻉ. ، ﺹ.ﺏ\n\nﺗﻨﻄﺒﻖ ﺷﺮﻭﻁ ﻭﺃﺣﻜﺎﻡ ﻭﻳﻮ ﺑﻨﻚ ﺍﻟﻘﻴﺎﺳﻴﺔ"
-            },
-            "validation_summary": {
-                "file": "/tmp/tmpqz60y8f5/page_3.pdf",
-                "validation_status": "no_significant_rule_findings",
-                "total_findings": 4,
-                "severity_counts": {
-                    "info": 4
-                },
-                "findings": [
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF producer information is missing",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF creation date is missing or unreadable",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF modification date is missing or unreadable",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "text_overlap",
-                        "severity": "info",
-                        "message": "Overlapping text spans were detected. These may be caused by normal PDF text layout and require visual review.",
-                        "evidence": {
-                            "overlap_count": 1,
-                            "overlapping_text": [
-                                {
-                                    "page": 1,
-                                    "text_1": "Page  of",
-                                    "text_2": "3",
-                                    "position_1": [
-                                        "538.28",
-                                        "760.68",
-                                        "568.79",
-                                        "767.43"
-                                    ],
-                                    "position_2": [
-                                        "555.49",
-                                        "760.68",
-                                        "559.48",
-                                        "767.43"
-                                    ],
-                                    "overlap_ratio": 1.0
-                                }
-                            ]
-                        }
-                    }
-                ]
-            },
-            "final_assessment": {
-                "status": "no_significant_anomaly_detected",
-                "assessment": "The document analysis shows no significant anomalies. Transaction validation could not be performed as no transaction table was detected in the document. Metadata validation found informational findings (missing producer, creator, and dates), which are common in generated or simplified PDFs and do not indicate tampering. Font validation and text validation found no significant issues; the single text overlap detected is noted as potentially normal layout behavior. No annotations, images, or signature fields were found that would require review. The overall rule-based status is 'no_significant_rule_findings'.",
-                "recommendations": []
-            }
-        },
-        {
-            "page_number": 4,
-            "page_type": "pdf_page",
-            "extraction": {
-                "page": 4,
-                "document_type": "bank_statement",
-                "fields": [
-                    {
-                        "label": "ACCOUNT HOLDER NAME",
-                        "value": ""
-                    },
-                    {
-                        "label": "ACCOUNT TYPE",
-                        "value": "Current"
-                    },
-                    {
-                        "label": "CURRENCY",
-                        "value": "GBP"
-                    },
-                    {
-                        "label": "ACCOUNT NAME",
-                        "value": ""
-                    },
-                    {
-                        "label": "ACCOUNT NUMBER",
-                        "value": ""
-                    },
-                    {
-                        "label": "IBAN",
-                        "value": ""
-                    },
-                    {
-                        "label": "OPENING BALANCE",
-                        "value": "0"
-                    },
-                    {
-                        "label": "CLOSING BALANCE",
-                        "value": "22.76"
-                    },
-                    {
-                        "label": "Period",
-                        "value": "FROM 01/04/2024 TO 30/04/2024"
-                    },
-                    {
-                        "label": "Address",
-                        "value": "Dubai, United Arab Emirates"
-                    },
-                    {
-                        "label": "Page Number",
-                        "value": "4 of 7"
-                    }
-                ],
-                "tables": [
-                    {
-                        "title": "",
-                        "page": 4,
-                        "columns": [
-                            "Date",
-                            "Ref. Number",
-                            "Description",
-                            "Amount (Incl. VAT)",
-                            "Balance (GBP)"
-                        ],
-                        "rows": [
-                            [
-                                "26/04/2024",
-                                "P114992533",
-                                "AED to GBP",
-                                "5,000",
-                                "5,000"
-                            ],
-                            [
-                                "26/04/2024",
-                                "P215048513",
-                                "AED to GBP",
-                                "22",
-                                "5,022"
-                            ],
-                            [
-                                "26/04/2024",
-                                "P215049546",
-                                "To HCVL GBP",
-                                "-5,000",
-                                "22"
-                            ],
-                            [
-                                "26/04/2024",
-                                "P215053739",
-                                "Swift International Transaction Fee",
-                                "-21.53",
-                                "0.47"
-                            ],
-                            [
-                                "26/04/2024",
-                                "P215067032",
-                                "EUR to GBP",
-                                "22.29",
-                                "22.76"
-                            ]
-                        ]
-                    }
-                ],
-                "other_text": "Please review this account statement and notify the Bank of any discrepancy within thirty (30) days of receiving it, failing which the account statement shall be deemed to be correct (subject to the Bank's right to rectify any error) and accepted by you\n\n(( ﻳﻮﻣ ً ﺎ ﻣﻦ ﺍﺳﺘﻼﻣﻪ ، ﻭﺇﻻ ﺳﻴﺘﻢ ﺍﻋﺘﺒﺎﺭ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﺻﺤﻴﺤ ً ﺎ )ﻋﻠﻰ ﺍﻥ ﻳﺤﺘﻔﻆ ﺍﻟﺒﻨﻚ ﺑﺤﻘﻪ ﻓﻲ ﺗﺼﺤﻴﺢ ﺃﱁ ﺧﻄﺄ30) ﺍﻟﺮﺟﺎﺀ ﻣﺮﺍﺟﻌﺔ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﻫﺬﺍ ﻭﺇﺑﻼﻍ ﺍﻟﺒﻨﻚ ﺑﺄﱁ ﺍﺧﺘﻼﻑ ﺧﻼﻝ ﺛﻼﺛﻴﻦ\n\nﻭﻣﻘﺒﻮﻟ ً ﺎ ﻣﻦ ﻗﺒﻠﻚ.\n\nThis is a digital stamp and does not require signature.\n\n© 2024 Wio Bank PJSC, PO Box 112437, Abu Dhabi\nWio Bank Standard Terms and Conditions are applicable\n\n، ﺃﺑﻮﻇﺒﻲ112437 ﻭﻳﻮ ﺑﻨﻚ ﺵ. ﻡ. ﻉ. ، ﺹ.ﺏ\nﺗﻨﻄﺒﻖ ﺷﺮﻭﻁ ﻭﺃﺣﻜﺎﻡ ﻭﻳﻮ ﺑﻨﻚ ﺍﻟﻘﻴﺎﺳﻴﺔ"
-            },
-            "validation_summary": {
-                "file": "/tmp/tmpqz60y8f5/page_4.pdf",
-                "validation_status": "no_significant_rule_findings",
-                "total_findings": 5,
-                "severity_counts": {
-                    "info": 5
-                },
-                "findings": [
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF producer information is missing",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF creation date is missing or unreadable",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF modification date is missing or unreadable",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "annotations",
-                        "severity": "info",
-                        "message": "PDF annotations were detected. Their actual appearance should be reviewed.",
-                        "evidence": {
-                            "count": 11,
-                            "annotations": [
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "11.27",
-                                        "161.48",
-                                        "161.94",
-                                        "188.5"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "9.47",
-                                        "177.06",
-                                        "133.69",
-                                        "198.7"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "14.27",
-                                        "189.03",
-                                        "171.46",
-                                        "212.53"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "14.91",
-                                        "200.47",
-                                        "76.11",
-                                        "222.11"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "313.34",
-                                        "122.44",
-                                        "420.16",
-                                        "145.91"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "316.94",
-                                        "135.04",
-                                        "389.55",
-                                        "159.68"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "317.54",
-                                        "147.01",
-                                        "436.66",
-                                        "170.49"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "315.77",
-                                        "223.91",
-                                        "387.18",
-                                        "244.91"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "315.74",
-                                        "241.27",
-                                        "449.89",
-                                        "265.33"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "318.14",
-                                        "190.85",
-                                        "573.93",
-                                        "214.32"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "_remaining_items": 1
-                                }
-                            ]
-                        }
-                    },
-                    {
-                        "category": "text_overlap",
-                        "severity": "info",
-                        "message": "Overlapping text spans were detected. These may be caused by normal PDF text layout and require visual review.",
-                        "evidence": {
-                            "overlap_count": 1,
-                            "overlapping_text": [
-                                {
-                                    "page": 1,
-                                    "text_1": "Page  of",
-                                    "text_2": "4",
-                                    "position_1": [
-                                        "538.28",
-                                        "760.68",
-                                        "568.79",
-                                        "767.43"
-                                    ],
-                                    "position_2": [
-                                        "555.49",
-                                        "760.68",
-                                        "559.48",
-                                        "767.43"
-                                    ],
-                                    "overlap_ratio": 1.0
-                                }
-                            ]
-                        }
-                    }
-                ]
-            },
-            "final_assessment": {
-                "status": "no_significant_anomaly_detected",
-                "assessment": "The document analysis found no significant anomalies. Transaction validation could not be performed as no transaction table was detected in the document. Metadata validation revealed informational findings: missing PDF producer, creator, creation date, and modification date. Font validation showed no significant findings with 3 fonts used and no font mismatches. Text validation detected 1 overlapping text span (likely normal layout for page numbering). Annotation validation detected 11 ink annotations, but their significance cannot be determined without visual inspection. Image validation found 6 embedded images with no coverage concerns. Document structure validation confirmed 1 page with standard dimensions. No embedded files or signature fields were detected. All findings are informational or require visual review.",
-                "recommendations": []
-            }
-        },
-        {
-            "page_number": 5,
-            "page_type": "pdf_page",
-            "extraction": {
-                "page": 5,
-                "document_type": "bank_statement",
-                "fields": [
-                    {
-                        "label": "ACCOUNT HOLDER NAME",
-                        "value": ""
-                    },
-                    {
-                        "label": "ACCOUNT TYPE",
-                        "value": "Current"
-                    },
-                    {
-                        "label": "CURRENCY",
-                        "value": "USD"
-                    },
-                    {
-                        "label": "ACCOUNT NAME",
-                        "value": ""
-                    },
-                    {
-                        "label": "ACCOUNT NUMBER",
-                        "value": ""
-                    },
-                    {
-                        "label": "OPENING BALANCE",
-                        "value": "7,733.64"
-                    },
-                    {
-                        "label": "CLOSING BALANCE",
-                        "value": "21.12"
-                    },
-                    {
-                        "label": "Period",
-                        "value": "FROM 01/04/2024 TO 30/04/2024"
-                    },
-                    {
-                        "label": "Location",
-                        "value": "Dubai, United Arab Emirates"
-                    },
-                    {
-                        "label": "Page Number",
-                        "value": "5 of 7"
-                    }
-                ],
-                "tables": [
-                    {
-                        "title": "Transaction Details",
-                        "page": 5,
-                        "columns": [
-                            "Date",
-                            "Ref. Number",
-                            "Description",
-                            "Amount (Incl. VAT)",
-                            "Balance (USD)"
-                        ],
-                        "rows": [
-                            [
-                                "02/04/2024",
-                                "P112593402",
-                                "USD to AED",
-                                "-571.97",
-                                "7,161.67"
-                            ],
-                            [
-                                "02/04/2024",
-                                "P112593739",
-                                "To Vitali Tal Yampolsky",
-                                "-6,250",
-                                "911.67"
-                            ],
-                            [
-                                "02/04/2024",
-                                "P112594116",
-                                "Swift International Transaction Fee",
-                                "-23.1",
-                                "888.57"
-                            ],
-                            [
-                                "04/04/2024",
-                                "P212863758",
-                                "AED to USD",
-                                "5,000",
-                                "5,888.57"
-                            ],
-                            [
-                                "04/04/2024",
-                                "P112845248",
-                                "To Efroyim Hecht Ltd",
-                                "-5,000",
-                                "888.57"
-                            ],
-                            [
-                                "04/04/2024",
-                                "P112845887",
-                                "Swift International Transaction Fee",
-                                "-23.1",
-                                "865.47"
-                            ],
-                            [
-                                "04/04/2024",
-                                "P012889847",
-                                "AED to USD",
-                                "6,000",
-                                "6,865.47"
-                            ],
-                            [
-                                "04/04/2024",
-                                "P212871095",
-                                "To Vitali Tal Yampolsky",
-                                "-6,250",
-                                "615.47"
-                            ],
-                            [
-                                "04/04/2024",
-                                "P212871747",
-                                "Swift International Transaction Fee",
-                                "-7.35",
-                                "608.12"
-                            ],
-                            [
-                                "08/04/2024",
-                                "P213250449",
-                                "AED to USD",
-                                "5,989.65",
-                                "6,597.77"
-                            ],
-                            [
-                                "08/04/2024",
-                                "P213250528",
-                                "To H CAPITAL VENTURES LIMITED",
-                                "-6,500",
-                                "97.77"
-                            ],
-                            [
-                                "08/04/2024",
-                                "P213250812",
-                                "Swift International Transaction Fee",
-                                "-7.35",
-                                "90.42"
-                            ],
-                            [
-                                "16/04/2024",
-                                "P013992802",
-                                "AED to USD",
-                                "17,000",
-                                "17,090.42"
-                            ],
-                            [
-                                "16/04/2024",
-                                "P013992924",
-                                "To MS AVIATION UK LTD",
-                                "-15,000",
-                                "2,090.42"
-                            ],
-                            [
-                                "16/04/2024",
-                                "P013993474",
-                                "Swift International Transaction Fee",
-                                "-23.1",
-                                "2,067.32"
-                            ]
-                        ]
-                    }
-                ],
-                "other_text": "Please review this account statement and notify the Bank of any discrepancy within thirty (30) days of receiving it, failing which the account statement shall be deemed to be correct (subject to the Bank's right to rectify any error) and accepted by you\n(( ﻳﻮﻣ ً ﺎ ﻣﻦ ﺍﺳﺘﻼﻣﻪ ، ﻭﺇﻻ ﺳﻴﺘﻢ ﺍﻋﺘﺒﺎﺭ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﺻﺤﻴﺤ ً ﺎ )ﻋﻠﻰ ﺍﻥ ﻳﺤﺘﻔﻆ ﺍﻟﺒﻨﻚ ﺑﺤﻘﻪ ﻓﻲ ﺗﺼﺤﻴﺢ ﺃﻱ ﺧﻄﺄ30) ﺍﻟﺮﺟﺎﺀ ﻣﺮﺍﺟﻌﺔ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﻫﺬﺍ ﻭﺇﺑﻼﻍ ﺍﻟﺒﻨﻚ ﺑﺄﻱ ﺍﺧﺘﻼﻑ ﺧﻼﻝ ﺛﻼﺛﻴﻦ\nﻭﻣﻘﺒﻮﻟ ً ﺎ ﻣﻦ ﻗﺒﻠﻚ.\nThis is a digital stamp and does not require signature.\n© 2024 Wio Bank PJSC, PO Box 112437, Abu Dhabi\nWio Bank Standard Terms and Conditions are applicable\n، ﺃﺑﻮﻇﺒﻲ112437 ﻭﻳﻮ ﺑﻨﻚ ﺵ. ﻡ. ﻉ. ، ﺹ.ﺏ\nﺗﻨﻄﺒﻖ ﺷﺮﻭﻁ ﻭﺃﺣﻜﺎﻡ ﻭﻳﻮ ﺑﻨﻚ ﺍﻟﻘﻴﺎﺳﻴﺔ"
-            },
-            "validation_summary": {
-                "file": "/tmp/tmpqz60y8f5/page_5.pdf",
-                "validation_status": "no_significant_rule_findings",
-                "total_findings": 5,
-                "severity_counts": {
-                    "info": 5
-                },
-                "findings": [
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF producer information is missing",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF creation date is missing or unreadable",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF modification date is missing or unreadable",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "annotations",
-                        "severity": "info",
-                        "message": "PDF annotations were detected. Their actual appearance should be reviewed.",
-                        "evidence": {
-                            "count": 12,
-                            "annotations": [
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "14.87",
-                                        "162.66",
-                                        "163.88",
-                                        "188.5"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "14.27",
-                                        "179.49",
-                                        "125.29",
-                                        "200.49"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "14.87",
-                                        "188.46",
-                                        "168.54",
-                                        "211.31"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "13.07",
-                                        "201.08",
-                                        "86.82",
-                                        "222.72"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "314.54",
-                                        "118.26",
-                                        "418.97",
-                                        "139.26"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "318.74",
-                                        "134.44",
-                                        "386.53",
-                                        "156.08"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "315.12",
-                                        "151.82",
-                                        "445.37",
-                                        "175.34"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "320.55",
-                                        "187.24",
-                                        "576.94",
-                                        "218.56"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "416.23",
-                                        "188.47",
-                                        "567.95",
-                                        "210.72"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "313.94",
-                                        "203.5",
-                                        "343.3",
-                                        "225.12"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "_remaining_items": 2
-                                }
-                            ]
-                        }
-                    },
-                    {
-                        "category": "text_overlap",
-                        "severity": "info",
-                        "message": "Overlapping text spans were detected. These may be caused by normal PDF text layout and require visual review.",
-                        "evidence": {
-                            "overlap_count": 1,
-                            "overlapping_text": [
-                                {
-                                    "page": 1,
-                                    "text_1": "Page  of",
-                                    "text_2": "5",
-                                    "position_1": [
-                                        "538.28",
-                                        "760.68",
-                                        "568.79",
-                                        "767.43"
-                                    ],
-                                    "position_2": [
-                                        "555.49",
-                                        "760.68",
-                                        "559.48",
-                                        "767.43"
-                                    ],
-                                    "overlap_ratio": 1.0
-                                }
-                            ]
-                        }
-                    }
-                ]
-            },
-            "final_assessment": {
-                "status": "no_significant_anomaly_detected",
-                "assessment": "The document analysis found no significant anomalies. Transaction validation could not be performed as no transaction table was detected in the document. Metadata validation revealed informational findings: missing PDF producer, creator, creation date, and modification date. Font validation showed no significant findings with 3 fonts used and no financial amount font mismatches. Text validation detected 1 overlapping text span (likely normal layout). Annotation validation detected 12 ink annotations, but their significance cannot be determined without visual inspection. Image validation found 5 embedded images with no coverage concerns. Document structure and embedded file validations passed. All findings are informational or require visual review.",
-                "recommendations": []
-            }
-        },
-        {
-            "page_number": 6,
-            "page_type": "pdf_page",
-            "extraction": {
-                "page": 6,
-                "document_type": "bank_statement",
-                "fields": [
-                    {
-                        "label": "Bank Name",
-                        "value": "Wio Business"
-                    },
-                    {
-                        "label": "Bank Name (Arabic)",
-                        "value": "بنك ويو"
-                    },
-                    {
-                        "label": "Address",
-                        "value": "PO Box 112437, Abu Dhabi"
-                    },
-                    {
-                        "label": "Address (Arabic)",
-                        "value": "، ص.ب. ، م.ع. ، 112437 أبو ظبي"
-                    },
-                    {
-                        "label": "Page Number",
-                        "value": "6 of 7"
-                    }
-                ],
-                "tables": [
-                    {
-                        "title": "",
-                        "page": 6,
-                        "columns": [
-                            "Date",
-                            "Ref. Number",
-                            "Description",
-                            "Amount (Incl. VAT)",
-                            "Balance (USD)"
-                        ],
-                        "rows": [
-                            [
-                                "18/04/2024",
-                                "P213974056",
-                                "To FRIENDS OF CHOSEN YESHIAS INC",
-                                "-2,000",
-                                "67.32"
-                            ],
-                            [
-                                "18/04/2024",
-                                "P214208314",
-                                "Swift International Transaction Fee",
-                                "-23.1",
-                                "44.22"
-                            ],
-                            [
-                                "21/04/2024",
-                                "P214488006",
-                                "AED to USD",
-                                "5,000",
-                                "5,044.22"
-                            ],
-                            [
-                                "26/04/2024",
-                                "P015028007",
-                                "To Efroyim Hecht Ltd",
-                                "-5,000",
-                                "44.22"
-                            ],
-                            [
-                                "26/04/2024",
-                                "P015028092",
-                                "Swift International Transaction Fee",
-                                "-23.1",
-                                "21.12"
-                            ]
-                        ]
-                    }
-                ],
-                "other_text": "Please review this account statement and notify the Bank of any discrepancy within thirty (30) days of receiving it, failing which the account statement shall be deemed to be correct (subject to the Bank's right to rectify any error) and accepted by you\n\n(( ﻳﻮﻣ ً ﺎ ﻣﻦ ﺍﺳﺘﻼﻣﻪ ، ﻭﺇﻻ ﺳﻴﺘﻢ ﺍﻋﺘﺒﺎﺭ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﺻﺤﻴﺤ ً ﺎ )ﻋﻠﻰ ﺍﻥ ﻳﺤﺘﻔﻆ ﺍﻟﺒﻨﻚ ﺑﺤﻘﻪ ﻓﻲ ﺗﺼﺤﻴﺢ ﺃﻱ ﺧﻄﺄ30) ﺍﻟﺮﺟﺎﺀ ﻣﺮﺍﺟﻌﺔ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﻫﺬﺍ ﻭﺇﺑﻼﻍ ﺍﻟﺒﻨﻚ ﺑﺄﻱ ﺍﺧﺘﻼﻑ ﺧﻼﻝ ﺛﻼﺛﻴﻦ\nﻭﻣﻘﺒﻮﻟ ً ﺎ ﻣﻦ ﻗﺒﻠﻚ.\n\nThis is a digital stamp and does not require signature.\n\n© 2024 Wio Bank PJSC, PO Box 112437, Abu Dhabi\nWio Bank Standard Terms and Conditions are applicable\n\nﺗﻨﻄﺒﻖ ﺷﺮﻭﻁ ﻭﺃﺣﻜﺎﻡ ﻭﻳﻮ ﺑﻨﻚ ﺍﻟﻘﻴﺎﺳﻴﺔ"
-            },
-            "validation_summary": {
-                "file": "/tmp/tmpqz60y8f5/page_6.pdf",
-                "validation_status": "no_significant_rule_findings",
-                "total_findings": 4,
-                "severity_counts": {
-                    "info": 4
-                },
-                "findings": [
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF producer information is missing",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF creation date is missing or unreadable",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF modification date is missing or unreadable",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "text_overlap",
-                        "severity": "info",
-                        "message": "Overlapping text spans were detected. These may be caused by normal PDF text layout and require visual review.",
-                        "evidence": {
-                            "overlap_count": 1,
-                            "overlapping_text": [
-                                {
-                                    "page": 1,
-                                    "text_1": "Page  of",
-                                    "text_2": "6",
-                                    "position_1": [
-                                        "538.28",
-                                        "760.68",
-                                        "568.79",
-                                        "767.43"
-                                    ],
-                                    "position_2": [
-                                        "555.49",
-                                        "760.68",
-                                        "559.48",
-                                        "767.43"
-                                    ],
-                                    "overlap_ratio": 1.0
-                                }
-                            ]
-                        }
-                    }
-                ]
-            },
-            "final_assessment": {
-                "status": "no_significant_anomaly_detected",
-                "assessment": "The document analysis found no significant anomalies. Transaction validation could not be performed as no transaction table was detected in the document. Metadata validation revealed informational findings: missing PDF producer, creator, creation date, and modification date. Font validation showed no significant findings with 3 fonts used. Text validation detected one overlapping text span (\"Page of\" and \"6\") which may be normal layout. No annotations, images, or signature fields were found. All findings are informational or indicate normal document structure.",
-                "recommendations": []
-            }
-        },
-        {
-            "page_number": 7,
-            "page_type": "pdf_page",
-            "extraction": {
-                "page": 7,
-                "document_type": "bank_statement",
-                "fields": [
-                    {
-                        "label": "ACCOUNT HOLDER NAME",
-                        "value": ""
-                    },
-                    {
-                        "label": "ACCOUNT TYPE",
-                        "value": "Current"
-                    },
-                    {
-                        "label": "CURRENCY",
-                        "value": "EUR"
-                    },
-                    {
-                        "label": "ACCOUNT NAME",
-                        "value": ""
-                    },
-                    {
-                        "label": "ACCOUNT NUMBER",
-                        "value": ""
-                    },
-                    {
-                        "label": "OPENING BALANCE",
-                        "value": "26.67"
-                    },
-                    {
-                        "label": "CLOSING BALANCE",
-                        "value": "0"
-                    },
-                    {
-                        "label": "Period",
-                        "value": "FROM 01/04/2024 TO 30/04/2024"
-                    },
-                    {
-                        "label": "Location",
-                        "value": "Dubai, United Arab Emirates"
-                    }
-                ],
-                "tables": [
-                    {
-                        "title": "",
-                        "page": 7,
-                        "columns": [
-                            "Date",
-                            "Ref. Number",
-                            "Description",
-                            "Amount (Incl. VAT)",
-                            "Balance (EUR)"
-                        ],
-                        "rows": [
-                            [
-                                "26/04/2024",
-                                "P215067031",
-                                "EUR to GBP",
-                                "-26.67",
-                                "0"
-                            ]
-                        ]
-                    }
-                ],
-                "other_text": "Please review this account statement and notify the Bank of any discrepancy within thirty (30) days of receiving it, failing which the account statement shall be deemed to be correct (subject to the Bank's right to rectify any error) and accepted by you\n\n(( ﻳﻮﻣ ً ﺎ ﻣﻦ ﺍﺳﺘﻼﻣﻪ ، ﻭﺇﻻ ﺳﻴﺘﻢ ﺍﻋﺘﺒﺎﺭ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﺻﺤﻴﺤ ً ﺎ )ﻋﻠﻰ ﺍﻥ ﻳﺤﺘﻔﻆ ﺍﻟﺒﻨﻚ ﺑﺤﻘﻪ ﻓﻲ ﺗﺼﺤﻴﺢ ﺃﻱ ﺧﻄﺄ30) ﺍﻟﺮﺟﺎﺀ ﻣﺮﺍﺟﻌﺔ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﻫﺬﺍ ﻭﺇﺑﻼﻍ ﺍﻟﺒﻨﻚ ﺑﺄﻱ ﺍﺧﺘﻼﻑ ﺧﻼﻝ ﺛﻼﺛﻴﻦ\nﻭﻣﻘﺒﻮﻟ ً ﺎ ﻣﻦ ﻗﺒﻠﻚ.\n\nThis is a digital stamp and does not require signature.\n\n© 2024 Wio Bank PJSC, PO Box 112437, Abu Dhabi\nWio Bank Standard Terms and Conditions are applicable\n\n، ﺃﺑﻮﻇﺒﻲ112437 ﻭﻳﻮ ﺑﻨﻚ ﺵ. ﻡ. ﻉ. ، ﺹ.ﺏ\nﺗﻨﻄﺒﻖ ﺷﺮﻭﻁ ﻭﺃﺣﻜﺎﻡ ﻭﻳﻮ ﺑﻨﻚ ﺍﻟﻘﻴﺎﺳﻴﺔ\n\nPage 7 of 7"
-            },
-            "validation_summary": {
-                "file": "/tmp/tmpqz60y8f5/page_7.pdf",
-                "validation_status": "no_significant_rule_findings",
-                "total_findings": 5,
-                "severity_counts": {
-                    "info": 5
-                },
-                "findings": [
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF producer information is missing",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF creation date is missing or unreadable",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "metadata",
-                        "severity": "info",
-                        "message": "PDF modification date is missing or unreadable",
-                        "evidence": {
-                            "producer": "",
-                            "creator": "",
-                            "creation_date": null,
-                            "modification_date": null
-                        }
-                    },
-                    {
-                        "category": "annotations",
-                        "severity": "info",
-                        "message": "PDF annotations were detected. Their actual appearance should be reviewed.",
-                        "evidence": {
-                            "count": 11,
-                            "annotations": [
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "12.47",
-                                        "163.25",
-                                        "179.94",
-                                        "184.9"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "10.67",
-                                        "175.24",
-                                        "129.33",
-                                        "199.3"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "14.87",
-                                        "189.06",
-                                        "175.01",
-                                        "213.34"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "13.89",
-                                        "200.49",
-                                        "71.9",
-                                        "221.49"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "316.34",
-                                        "116.43",
-                                        "420.91",
-                                        "138.08"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "315.14",
-                                        "131.07",
-                                        "387.86",
-                                        "157.28"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "318.74",
-                                        "147.62",
-                                        "437.93",
-                                        "170.49"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "315.14",
-                                        "189.07",
-                                        "584.07",
-                                        "214.32"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "313.94",
-                                        "203.5",
-                                        "334.94",
-                                        "224.5"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "page": 1,
-                                    "type": "Ink",
-                                    "author": "",
-                                    "content": "",
-                                    "date": "",
-                                    "modification_date": "",
-                                    "position": [
-                                        "318.14",
-                                        "228.12",
-                                        "384.45",
-                                        "249.72"
-                                    ],
-                                    "flags": 4,
-                                    "opacity": 1.0,
-                                    "appearance_available": null
-                                },
-                                {
-                                    "_remaining_items": 1
-                                }
-                            ]
-                        }
-                    },
-                    {
-                        "category": "text_overlap",
-                        "severity": "info",
-                        "message": "Overlapping text spans were detected. These may be caused by normal PDF text layout and require visual review.",
-                        "evidence": {
-                            "overlap_count": 1,
-                            "overlapping_text": [
-                                {
-                                    "page": 1,
-                                    "text_1": "Page  of",
-                                    "text_2": "7",
-                                    "position_1": [
-                                        "538.28",
-                                        "760.68",
-                                        "568.79",
-                                        "767.43"
-                                    ],
-                                    "position_2": [
-                                        "555.49",
-                                        "760.68",
-                                        "559.48",
-                                        "767.43"
-                                    ],
-                                    "overlap_ratio": 1.0
-                                }
-                            ]
-                        }
-                    }
-                ]
-            },
-            "final_assessment": {
-                "status": "no_significant_anomaly_detected",
-                "assessment": "The document analysis found no significant anomalies. Transaction validation could not be performed as no transaction table was detected in the document. Metadata validation revealed informational findings: missing PDF producer, creator, creation date, and modification date. Font validation showed no significant findings with 3 fonts used and no font mismatches. Text validation detected 1 overlapping text span (likely normal layout for page numbering). Annotation validation detected 11 ink annotations, but their significance cannot be determined without visual inspection. Image validation found 5 embedded images with no coverage concerns. Document structure validation confirmed 1 page with standard dimensions. No embedded files or signature fields were detected. All findings are informational or require visual review.",
+                "assessment": "The document contains a detected transaction table with no records (empty table), which is a valid state for certain document types. Metadata is missing (producer, creator, dates), and 7 ink annotations were detected but their visual appearance cannot be determined from the report alone. Font, text, structure, and signature checks show no significant findings. Rule-based checks cannot establish document authenticity or prove tampering.",
                 "recommendations": []
             }
         }
     ],
     "merged_tables": [
         {
-            "title": "Summary of Accounts",
+            "title": "",
             "columns": [
-                "ACCOUNT IBAN",
-                "CLOSING BALANCE"
+                "Balance",
+                "Credit",
+                "Debit",
+                "Value Date",
+                "Description",
+                "Date"
             ],
             "rows": [
                 [
+                    "29,177.40",
                     "",
-                    "20,683.37 AED"
+                    "250.00",
+                    "29/04/2024",
+                    "Local Fund Transfer",
+                    "29/04/2024"
                 ],
                 [
+                    "29,172.40",
                     "",
-                    "22.76 GBP"
+                    "5.00",
+                    "29/04/2024",
+                    "Transfer Charges",
+                    "29/04/2024"
                 ],
                 [
+                    "29,172.15",
                     "",
-                    "21.12 USD"
+                    "0.25",
+                    "29/04/2024",
+                    "VAT",
+                    "29/04/2024"
                 ],
                 [
+                    "29,171.15",
                     "",
-                    "0 EUR"
+                    "1.00",
+                    "29/04/2024",
+                    "Correspondant Charges",
+                    "29/04/2024"
+                ],
+                [
+                    "29,173.60",
+                    "2.45",
+                    "",
+                    "01/05/2024",
+                    "Credit Interest",
+                    "30/04/2024"
+                ],
+                [
+                    "7,373,173.60",
+                    "7,344,000.00",
+                    "",
+                    "17/05/2024",
+                    "Inward Transfer Credit",
+                    "17/05/2024"
+                ],
+                [
+                    "33,173.60",
+                    "",
+                    "7,340,000.00",
+                    "21/05/2024",
+                    "Debit Cheque Clearing",
+                    "21/05/2024"
+                ],
+                [
+                    "4,255,973.60",
+                    "4,222,800.00",
+                    "",
+                    "22/05/2024",
+                    "Inward Transfer Credit",
+                    "22/05/2024"
+                ],
+                [
+                    "35,473.60",
+                    "",
+                    "4,220,500.00",
+                    "23/05/2024",
+                    "Debit Cheque Clearing",
+                    "23/05/2024"
+                ],
+                [
+                    "35,705.91",
+                    "232.31",
+                    "",
+                    "01/06/2024",
+                    "Credit Interest",
+                    "31/05/2024"
+                ],
+                [
+                    "457,755.91",
+                    "422,050.00",
+                    "",
+                    "06/06/2024",
+                    "Inward Transfer Credit",
+                    "06/06/2024"
+                ],
+                [
+                    "85,255.91",
+                    "",
+                    "372,500.00",
+                    "06/06/2024",
+                    "Local Fund Transfer",
+                    "06/06/2024"
+                ],
+                [
+                    "85,250.91",
+                    "",
+                    "5.00",
+                    "06/06/2024",
+                    "Transfer Charges",
+                    "06/06/2024"
+                ],
+                [
+                    "85,250.66",
+                    "",
+                    "0.25",
+                    "06/06/2024",
+                    "VAT",
+                    "06/06/2024"
+                ],
+                [
+                    "3,585,250.66",
+                    "3,500,000.00",
+                    "",
+                    "10/06/2024",
+                    "Goods Bought or Sold-Incoming FTS-ETHOS L.L.C-FZ/REF/",
+                    "10/06/2024"
+                ],
+                [
+                    "85,250.66",
+                    "",
+                    "3,500,000.00",
+                    "11/06/2024",
+                    "Inward Transfer Debit",
+                    "11/06/2024"
+                ],
+                [
+                    "2,016,722.66",
+                    "1,931,472.00",
+                    "",
+                    "13/06/2024",
+                    "Inward Transfer Credit",
+                    "13/06/2024"
+                ],
+                [
+                    "1,946,722.66",
+                    "",
+                    "70,000.00",
+                    "27/06/2024",
+                    "cheque Withdrawal",
+                    "27/06/2024"
+                ],
+                [
+                    "1,947,002.50",
+                    "279.84",
+                    "",
+                    "01/07/2024",
+                    "Credit Interest",
+                    "29/06/2024"
+                ],
+                [
+                    "1,740,002.50",
+                    "",
+                    "207,000.00",
+                    "01/07/2024",
+                    "Local Fund Transfer",
+                    "01/07/2024"
+                ],
+                [
+                    "1,739,997.50",
+                    "",
+                    "5.00",
+                    "01/07/2024",
+                    "Transfer Charges",
+                    "01/07/2024"
+                ],
+                [
+                    "1,739,997.25",
+                    "",
+                    "0.25",
+                    "01/07/2024",
+                    "VAT",
+                    "01/07/2024"
+                ],
+                [
+                    "1,248,817.25",
+                    "",
+                    "491,180.00",
+                    "01/07/2024",
+                    "Inward Transfer Debit",
+                    "01/07/2024"
+                ],
+                [
+                    "1,248,792.25",
+                    "",
+                    "25.00",
+                    "03/07/2024",
+                    "Cheque Book Request",
+                    "03/07/2024"
+                ],
+                [
+                    "1,248,791.00",
+                    "",
+                    "1.25",
+                    "03/07/2024",
+                    "VAT",
+                    "03/07/2024"
+                ],
+                [
+                    "1,170,491.00",
+                    "",
+                    "78,300.00",
+                    "03/07/2024",
+                    "cheque Withdrawal",
+                    "03/07/2024"
+                ],
+                [
+                    "1,886,141.00",
+                    "715,650.00",
+                    "",
+                    "03/07/2024",
+                    "Inward Transfer Credit",
+                    "03/07/2024"
+                ],
+                [
+                    "1,605,019.00",
+                    "",
+                    "281,122.00",
+                    "03/07/2024",
+                    "Inward Transfer Debit",
+                    "03/07/2024"
+                ],
+                [
+                    "7,905,019.00",
+                    "6,300,000.00",
+                    "",
+                    "05/07/2024",
+                    "Inward Transfer Credit",
+                    "05/07/2024"
+                ],
+                [
+                    "7,815,019.00",
+                    "",
+                    "90,000.00",
+                    "08/07/2024",
+                    "Local Fund Transfer",
+                    "08/07/2024"
+                ],
+                [
+                    "7,815,014.00",
+                    "",
+                    "5.00",
+                    "08/07/2024",
+                    "Transfer Charges",
+                    "08/07/2024"
+                ],
+                [
+                    "7,815,013.75",
+                    "",
+                    "0.25",
+                    "08/07/2024",
+                    "VAT",
+                    "08/07/2024"
+                ],
+                [
+                    "7,345,657.75",
+                    "",
+                    "469,356.00",
+                    "09/07/2024",
+                    "Inward Transfer Debit",
+                    "09/07/2024"
+                ],
+                [
+                    "7,345,537.75",
+                    "",
+                    "120.00",
+                    "10/07/2024",
+                    "Correspondant Charges",
+                    "10/07/2024"
+                ],
+                [
+                    "1,361,287.75",
+                    "5,984,250.00",
+                    "",
+                    "10/07/2024",
+                    "Outgoing Transfer",
+                    "10/07/2024"
+                ],
+                [
+                    "1,361,187.75",
+                    "",
+                    "100.00",
+                    "10/07/2024",
+                    "Transfer Charges",
+                    "10/07/2024"
+                ],
+                [
+                    "1,361,182.75",
+                    "",
+                    "5.00",
+                    "10/07/2024",
+                    "VAT",
+                    "10/07/2024"
+                ],
+                [
+                    "1,136,182.75",
+                    "",
+                    "225,000.00",
+                    "11/07/2024",
+                    "Local Fund Transfer",
+                    "11/07/2024"
+                ],
+                [
+                    "1,136,177.75",
+                    "",
+                    "5.00",
+                    "11/07/2024",
+                    "Transfer Charges",
+                    "11/07/2024"
+                ],
+                [
+                    "1,136,177.50",
+                    "",
+                    "0.25",
+                    "11/07/2024",
+                    "VAT",
+                    "11/07/2024"
+                ],
+                [
+                    "774,177.50",
+                    "",
+                    "362,000.00",
+                    "12/07/2024",
+                    "Local Fund Transfer",
+                    "12/07/2024"
+                ],
+                [
+                    "774,172.50",
+                    "",
+                    "5.00",
+                    "12/07/2024",
+                    "Transfer Charges",
+                    "12/07/2024"
+                ],
+                [
+                    "774,172.25",
+                    "",
+                    "0.25",
+                    "12/07/2024",
+                    "VAT",
+                    "12/07/2024"
+                ],
+                [
+                    "1,773,036.25",
+                    "998,864.00",
+                    "",
+                    "17/07/2024",
+                    "Inward Transfer Credit",
+                    "17/07/2024"
+                ],
+                [
+                    "1,772,916.25",
+                    "",
+                    "120.00",
+                    "19/07/2024",
+                    "Correspondant Charges",
+                    "19/07/2024"
+                ],
+                [
+                    "766,881.55",
+                    "",
+                    "1,006,034.70",
+                    "19/07/2024",
+                    "Outgoing Transfer",
+                    "19/07/2024"
+                ],
+                [
+                    "766,781.55",
+                    "",
+                    "100.00",
+                    "19/07/2024",
+                    "Transfer Charges",
+                    "19/07/2024"
+                ],
+                [
+                    "766,776.55",
+                    "",
+                    "5.00",
+                    "19/07/2024",
+                    "VAT",
+                    "19/07/2024"
+                ],
+                [
+                    "1,256,776.55",
+                    "490,000.00",
+                    "",
+                    "22/07/2024",
+                    "Outward Clearing",
+                    "22/07/2024"
+                ],
+                [
+                    "1,256,771.55",
+                    "",
+                    "5.00",
+                    "22/07/2024",
+                    "Outward cheque Clearing Charges",
+                    "22/07/2024"
                 ]
             ],
             "pages": [
                 1
-            ]
-        },
-        {
-            "title": "",
-            "columns": [
-                "Date",
-                "Ref. Number",
-                "Description",
-                "Amount (Incl. VAT)",
-                "Balance (AED)"
-            ],
-            "rows": [
-                [
-                    "01/04/2024",
-                    "P012470803",
-                    "Salary_transfer transaction",
-                    "-42,000",
-                    "966.41"
-                ],
-                [
-                    "02/04/2024",
-                    "P112593077",
-                    "To OBC DOWNTOWN BUSINESS CENTER LLC",
-                    "-167.48",
-                    "798.93"
-                ],
-                [
-                    "02/04/2024",
-                    "P112593403",
-                    "USD to AED",
-                    "2,099.99",
-                    "2,898.92"
-                ],
-                [
-                    "02/04/2024",
-                    "P112593555",
-                    "To SUFYAN TAWFIQ SUFYAN ABU AL SOUD",
-                    "-2,867",
-                    "31.92"
-                ],
-                [
-                    "04/04/2024",
-                    "P012882696",
-                    "From Efroyim Hecht",
-                    "90,000",
-                    "90,031.92"
-                ],
-                [
-                    "04/04/2024",
-                    "P212863754",
-                    "AED to USD",
-                    "-18,365",
-                    "71,666.92"
-                ],
-                [
-                    "04/04/2024",
-                    "P012889845",
-                    "AED to USD",
-                    "-22,038",
-                    "49,628.92"
-                ],
-                [
-                    "08/04/2024",
-                    "P213250445",
-                    "AED to USD",
-                    "-22,000",
-                    "27,628.92"
-                ],
-                [
-                    "10/04/2024",
-                    "P213028150",
-                    "St regis bal harbour",
-                    "-16,988.52",
-                    "10,640.4"
-                ],
-                [
-                    "10/04/2024",
-                    "P213459009",
-                    "Foreign exchange transaction fee",
-                    "-339.77",
-                    "10,300.63"
-                ],
-                [
-                    "15/04/2024",
-                    "P213545344",
-                    "Ionos cloud ltd",
-                    "-112.32",
-                    "10,188.31"
-                ],
-                [
-                    "15/04/2024",
-                    "P213797622",
-                    "Foreign exchange transaction fee",
-                    "-2.24",
-                    "10,186.07"
-                ],
-                [
-                    "16/04/2024",
-                    "P113956571",
-                    "From HW CAPITAL INVESTMENTS SPV LIMITED",
-                    "69,973.75",
-                    "80,159.82"
-                ],
-                [
-                    "16/04/2024",
-                    "P013992801",
-                    "AED to USD",
-                    "-62,441",
-                    "17,718.82"
-                ],
-                [
-                    "18/04/2024",
-                    "P114183344",
-                    "From HW CAPITAL INVESTMENTS SPV LIMITED",
-                    "150,000",
-                    "167,718.82"
-                ],
-                [
-                    "18/04/2024",
-                    "P214215959",
-                    "To Efroyim Hecht",
-                    "-65,000",
-                    "102,718.82"
-                ],
-                [
-                    "20/04/2024",
-                    "P213977612",
-                    "Ionos cloud ltd",
-                    "-6.89",
-                    "102,711.93"
-                ],
-                [
-                    "20/04/2024",
-                    "P214339851",
-                    "Foreign exchange transaction fee",
-                    "-0.13",
-                    "102,711.8"
-                ],
-                [
-                    "21/04/2024",
-                    "P214488002",
-                    "AED to USD",
-                    "-18,365",
-                    "84,346.8"
-                ],
-                [
-                    "24/04/2024",
-                    "P114739249",
-                    "Subscription fee for Apr 2024",
-                    "-249",
-                    "84,097.8"
-                ],
-                [
-                    "25/04/2024",
-                    "P114948926",
-                    "To Efroyim Hecht",
-                    "-40,000",
-                    "44,097.8"
-                ],
-                [
-                    "26/04/2024",
-                    "P114992532",
-                    "AED to GBP",
-                    "-23,311.75",
-                    "20,786.05"
-                ],
-                [
-                    "26/04/2024",
-                    "P215048512",
-                    "AED to GBP",
-                    "-102.68",
-                    "20,683.37"
-                ]
-            ],
-            "pages": [
-                2,
-                3
-            ]
-        },
-        {
-            "title": "",
-            "columns": [
-                "Date",
-                "Ref. Number",
-                "Description",
-                "Amount (Incl. VAT)",
-                "Balance (GBP)"
-            ],
-            "rows": [
-                [
-                    "26/04/2024",
-                    "P114992533",
-                    "AED to GBP",
-                    "5,000",
-                    "5,000"
-                ],
-                [
-                    "26/04/2024",
-                    "P215048513",
-                    "AED to GBP",
-                    "22",
-                    "5,022"
-                ],
-                [
-                    "26/04/2024",
-                    "P215049546",
-                    "To HCVL GBP",
-                    "-5,000",
-                    "22"
-                ],
-                [
-                    "26/04/2024",
-                    "P215053739",
-                    "Swift International Transaction Fee",
-                    "-21.53",
-                    "0.47"
-                ],
-                [
-                    "26/04/2024",
-                    "P215067032",
-                    "EUR to GBP",
-                    "22.29",
-                    "22.76"
-                ]
-            ],
-            "pages": [
-                4
-            ]
-        },
-        {
-            "title": "Transaction Details",
-            "columns": [
-                "Date",
-                "Ref. Number",
-                "Description",
-                "Amount (Incl. VAT)",
-                "Balance (USD)"
-            ],
-            "rows": [
-                [
-                    "02/04/2024",
-                    "P112593402",
-                    "USD to AED",
-                    "-571.97",
-                    "7,161.67"
-                ],
-                [
-                    "02/04/2024",
-                    "P112593739",
-                    "To Vitali Tal Yampolsky",
-                    "-6,250",
-                    "911.67"
-                ],
-                [
-                    "02/04/2024",
-                    "P112594116",
-                    "Swift International Transaction Fee",
-                    "-23.1",
-                    "888.57"
-                ],
-                [
-                    "04/04/2024",
-                    "P212863758",
-                    "AED to USD",
-                    "5,000",
-                    "5,888.57"
-                ],
-                [
-                    "04/04/2024",
-                    "P112845248",
-                    "To Efroyim Hecht Ltd",
-                    "-5,000",
-                    "888.57"
-                ],
-                [
-                    "04/04/2024",
-                    "P112845887",
-                    "Swift International Transaction Fee",
-                    "-23.1",
-                    "865.47"
-                ],
-                [
-                    "04/04/2024",
-                    "P012889847",
-                    "AED to USD",
-                    "6,000",
-                    "6,865.47"
-                ],
-                [
-                    "04/04/2024",
-                    "P212871095",
-                    "To Vitali Tal Yampolsky",
-                    "-6,250",
-                    "615.47"
-                ],
-                [
-                    "04/04/2024",
-                    "P212871747",
-                    "Swift International Transaction Fee",
-                    "-7.35",
-                    "608.12"
-                ],
-                [
-                    "08/04/2024",
-                    "P213250449",
-                    "AED to USD",
-                    "5,989.65",
-                    "6,597.77"
-                ],
-                [
-                    "08/04/2024",
-                    "P213250528",
-                    "To H CAPITAL VENTURES LIMITED",
-                    "-6,500",
-                    "97.77"
-                ],
-                [
-                    "08/04/2024",
-                    "P213250812",
-                    "Swift International Transaction Fee",
-                    "-7.35",
-                    "90.42"
-                ],
-                [
-                    "16/04/2024",
-                    "P013992802",
-                    "AED to USD",
-                    "17,000",
-                    "17,090.42"
-                ],
-                [
-                    "16/04/2024",
-                    "P013992924",
-                    "To MS AVIATION UK LTD",
-                    "-15,000",
-                    "2,090.42"
-                ],
-                [
-                    "16/04/2024",
-                    "P013993474",
-                    "Swift International Transaction Fee",
-                    "-23.1",
-                    "2,067.32"
-                ],
-                [
-                    "18/04/2024",
-                    "P213974056",
-                    "To FRIENDS OF CHOSEN YESHIAS INC",
-                    "-2,000",
-                    "67.32"
-                ],
-                [
-                    "18/04/2024",
-                    "P214208314",
-                    "Swift International Transaction Fee",
-                    "-23.1",
-                    "44.22"
-                ],
-                [
-                    "21/04/2024",
-                    "P214488006",
-                    "AED to USD",
-                    "5,000",
-                    "5,044.22"
-                ],
-                [
-                    "26/04/2024",
-                    "P015028007",
-                    "To Efroyim Hecht Ltd",
-                    "-5,000",
-                    "44.22"
-                ],
-                [
-                    "26/04/2024",
-                    "P015028092",
-                    "Swift International Transaction Fee",
-                    "-23.1",
-                    "21.12"
-                ]
-            ],
-            "pages": [
-                5,
-                6
-            ]
-        },
-        {
-            "title": "",
-            "columns": [
-                "Date",
-                "Ref. Number",
-                "Description",
-                "Amount (Incl. VAT)",
-                "Balance (EUR)"
-            ],
-            "rows": [
-                [
-                    "26/04/2024",
-                    "P215067031",
-                    "EUR to GBP",
-                    "-26.67",
-                    "0"
-                ]
-            ],
-            "pages": [
-                7
             ]
         }
     ],
