@@ -1,0 +1,254 @@
+{
+  "file": "/tmp/tmpqz60y8f5/page_4.pdf",
+  "validation_status": "no_significant_rule_findings",
+  "total_findings": 5,
+  "severity_counts": {
+    "info": 5
+  },
+  "findings": [
+    {
+      "category": "metadata",
+      "severity": "info",
+      "message": "PDF producer information is missing",
+      "evidence": {
+        "producer": "",
+        "creator": "",
+        "creation_date": null,
+        "modification_date": null
+      }
+    },
+    {
+      "category": "metadata",
+      "severity": "info",
+      "message": "PDF creation date is missing or unreadable",
+      "evidence": {
+        "producer": "",
+        "creator": "",
+        "creation_date": null,
+        "modification_date": null
+      }
+    },
+    {
+      "category": "metadata",
+      "severity": "info",
+      "message": "PDF modification date is missing or unreadable",
+      "evidence": {
+        "producer": "",
+        "creator": "",
+        "creation_date": null,
+        "modification_date": null
+      }
+    },
+    {
+      "category": "annotations",
+      "severity": "info",
+      "message": "PDF annotations were detected. Their actual appearance should be reviewed.",
+      "evidence": {
+        "count": 11,
+        "annotations": [
+          {
+            "page": 1,
+            "type": "Ink",
+            "author": "",
+            "content": "",
+            "date": "",
+            "modification_date": "",
+            "position": [
+              "11.27",
+              "161.48",
+              "161.94",
+              "188.5"
+            ],
+            "flags": 4,
+            "opacity": 1.0,
+            "appearance_available": null
+          },
+          {
+            "page": 1,
+            "type": "Ink",
+            "author": "",
+            "content": "",
+            "date": "",
+            "modification_date": "",
+            "position": [
+              "9.47",
+              "177.06",
+              "133.69",
+              "198.7"
+            ],
+            "flags": 4,
+            "opacity": 1.0,
+            "appearance_available": null
+          },
+          {
+            "page": 1,
+            "type": "Ink",
+            "author": "",
+            "content": "",
+            "date": "",
+            "modification_date": "",
+            "position": [
+              "14.27",
+              "189.03",
+              "171.46",
+              "212.53"
+            ],
+            "flags": 4,
+            "opacity": 1.0,
+            "appearance_available": null
+          },
+          {
+            "page": 1,
+            "type": "Ink",
+            "author": "",
+            "content": "",
+            "date": "",
+            "modification_date": "",
+            "position": [
+              "14.91",
+              "200.47",
+              "76.11",
+              "222.11"
+            ],
+            "flags": 4,
+            "opacity": 1.0,
+            "appearance_available": null
+          },
+          {
+            "page": 1,
+            "type": "Ink",
+            "author": "",
+            "content": "",
+            "date": "",
+            "modification_date": "",
+            "position": [
+              "313.34",
+              "122.44",
+              "420.16",
+              "145.91"
+            ],
+            "flags": 4,
+            "opacity": 1.0,
+            "appearance_available": null
+          },
+          {
+            "page": 1,
+            "type": "Ink",
+            "author": "",
+            "content": "",
+            "date": "",
+            "modification_date": "",
+            "position": [
+              "316.94",
+              "135.04",
+              "389.55",
+              "159.68"
+            ],
+            "flags": 4,
+            "opacity": 1.0,
+            "appearance_available": null
+          },
+          {
+            "page": 1,
+            "type": "Ink",
+            "author": "",
+            "content": "",
+            "date": "",
+            "modification_date": "",
+            "position": [
+              "317.54",
+              "147.01",
+              "436.66",
+              "170.49"
+            ],
+            "flags": 4,
+            "opacity": 1.0,
+            "appearance_available": null
+          },
+          {
+            "page": 1,
+            "type": "Ink",
+            "author": "",
+            "content": "",
+            "date": "",
+            "modification_date": "",
+            "position": [
+              "315.77",
+              "223.91",
+              "387.18",
+              "244.91"
+            ],
+            "flags": 4,
+            "opacity": 1.0,
+            "appearance_available": null
+          },
+          {
+            "page": 1,
+            "type": "Ink",
+            "author": "",
+            "content": "",
+            "date": "",
+            "modification_date": "",
+            "position": [
+              "315.74",
+              "241.27",
+              "449.89",
+              "265.33"
+            ],
+            "flags": 4,
+            "opacity": 1.0,
+            "appearance_available": null
+          },
+          {
+            "page": 1,
+            "type": "Ink",
+            "author": "",
+            "content": "",
+            "date": "",
+            "modification_date": "",
+            "position": [
+              "318.14",
+              "190.85",
+              "573.93",
+              "214.32"
+            ],
+            "flags": 4,
+            "opacity": 1.0,
+            "appearance_available": null
+          },
+          {
+            "_remaining_items": 1
+          }
+        ]
+      }
+    },
+    {
+      "category": "text_overlap",
+      "severity": "info",
+      "message": "Overlapping text spans were detected. These may be caused by normal PDF text layout and require visual review.",
+      "evidence": {
+        "overlap_count": 1,
+        "overlapping_text": [
+          {
+            "page": 1,
+            "text_1": "Page  of",
+            "text_2": "4",
+            "position_1": [
+              "538.28",
+              "760.68",
+              "568.79",
+              "767.43"
+            ],
+            "position_2": [
+              "555.49",
+              "760.68",
+              "559.48",
+              "767.43"
+            ],
+            "overlap_ratio": 1.0
+          }
+        ]
+      }
+    }
+  ]
+}

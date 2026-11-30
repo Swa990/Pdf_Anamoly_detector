@@ -1,0 +1,138 @@
+{
+  "source_file": "bank_account_statement.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "document_type": "bank_statement",
+      "fields": [
+        {
+          "label": "ACCOUNT HOLDER",
+          "value": "SHUN TONG JOLIN LADY SALON"
+        },
+        {
+          "label": "ADDRESS",
+          "value": "MAD INA AVENUES, Shop A7\nNad Al Hamar\nDubai, United Arab Emirates"
+        },
+        {
+          "label": "STATEMENT PERIOD",
+          "value": "FROM 01/11/2026 TO 05/11/2026"
+        },
+        {
+          "label": "ACCOUNT IBAN",
+          "value": "AE730860000009120660921"
+        },
+        {
+          "label": "CLOSING BALANCE",
+          "value": "0 AED"
+        },
+        {
+          "label": "PAGE",
+          "value": "1 of 2"
+        }
+      ],
+      "tables": [
+        {
+          "title": "Summary of Accounts",
+          "page": 1,
+          "columns": [
+            "ACCOUNT IBAN",
+            "CLOSING BALANCE"
+          ],
+          "rows": [
+            [
+              "AE730860000009120660921",
+              "0 AED"
+            ]
+          ]
+        }
+      ],
+      "other_text": "Please review this account statement and notify the Bank of any discrepancy within thirty (30) days of receiving it, failing which the account statement shall be deemed to be correct (subject to the Bank's right to rectify any error) and accepted by you\nThis is a digital stamp and does not require signature.\n© 2026 Wio Bank PJSC, PO Box 112437, Abu Dhabi\nWio Bank Standard Terms and Conditions are applicable\n112437 . . . ."
+    },
+    {
+      "page": 2,
+      "document_type": "bank_statement",
+      "fields": [
+        {
+          "label": "ACCOUNT HOLDER NAME",
+          "value": "SHUN TONG JOLIN LADY SALON"
+        },
+        {
+          "label": "ACCOUNT TYPE",
+          "value": "Current"
+        },
+        {
+          "label": "CURRENCY",
+          "value": "AED"
+        },
+        {
+          "label": "ACCOUNT NAME",
+          "value": "SHUN TONG JOLIN LADY SALON"
+        },
+        {
+          "label": "ACCOUNT NUMBER",
+          "value": "9120660921"
+        },
+        {
+          "label": "IBAN",
+          "value": "AE730860000009120660921"
+        },
+        {
+          "label": "OPENING BALANCE",
+          "value": "0"
+        },
+        {
+          "label": "CLOSING BALANCE",
+          "value": "0"
+        }
+      ],
+      "tables": [
+        {
+          "title": "",
+          "page": 2,
+          "columns": [
+            "Date",
+            "Ref. Number",
+            "Description",
+            "Amount (Incl. VAT)",
+            "Balance (AED)"
+          ],
+          "rows": []
+        }
+      ],
+      "other_text": "ACCOUNT STATEMENT FROM 01/11/2026 TO 05/11/2026 SHUN TONG JOLIN LADY SALON MAD INA AVENUES, Shop A7 Nad Al Hamar Dubai, United Arab Emirates Please review this account statement and notify the Bank of any discrepancy within thirty (30) days of receiving it, failing which the account statement shall be deemed to be correct (subject to the Bank's right to rectify any error) and accepted by you . ( ) (30) Page 2 of 2 © 2026 Wio Bank PJSC, PO Box 112437, Abu Dhabi Wio Bank Standard Terms and Conditions are applicable 112437 . . . . This is a digital stamp and does not require signature."
+    }
+  ],
+  "merged_tables": [
+    {
+      "title": "Summary of Accounts",
+      "columns": [
+        "ACCOUNT IBAN",
+        "CLOSING BALANCE"
+      ],
+      "rows": [
+        [
+          "AE730860000009120660921",
+          "0 AED"
+        ]
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "title": "",
+      "columns": [
+        "Date",
+        "Ref. Number",
+        "Description",
+        "Amount (Incl. VAT)",
+        "Balance (AED)"
+      ],
+      "rows": [],
+      "pages": [
+        2
+      ]
+    }
+  ],
+  "validation": []
+}

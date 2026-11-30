@@ -1,0 +1,71 @@
+{
+  "file": "/tmp/tmpqz60y8f5/page_6.pdf",
+  "validation_status": "no_significant_rule_findings",
+  "total_findings": 4,
+  "severity_counts": {
+    "info": 4
+  },
+  "findings": [
+    {
+      "category": "metadata",
+      "severity": "info",
+      "message": "PDF producer information is missing",
+      "evidence": {
+        "producer": "",
+        "creator": "",
+        "creation_date": null,
+        "modification_date": null
+      }
+    },
+    {
+      "category": "metadata",
+      "severity": "info",
+      "message": "PDF creation date is missing or unreadable",
+      "evidence": {
+        "producer": "",
+        "creator": "",
+        "creation_date": null,
+        "modification_date": null
+      }
+    },
+    {
+      "category": "metadata",
+      "severity": "info",
+      "message": "PDF modification date is missing or unreadable",
+      "evidence": {
+        "producer": "",
+        "creator": "",
+        "creation_date": null,
+        "modification_date": null
+      }
+    },
+    {
+      "category": "text_overlap",
+      "severity": "info",
+      "message": "Overlapping text spans were detected. These may be caused by normal PDF text layout and require visual review.",
+      "evidence": {
+        "overlap_count": 1,
+        "overlapping_text": [
+          {
+            "page": 1,
+            "text_1": "Page  of",
+            "text_2": "6",
+            "position_1": [
+              "538.28",
+              "760.68",
+              "568.79",
+              "767.43"
+            ],
+            "position_2": [
+              "555.49",
+              "760.68",
+              "559.48",
+              "767.43"
+            ],
+            "overlap_ratio": 1.0
+          }
+        ]
+      }
+    }
+  ]
+}

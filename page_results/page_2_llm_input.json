@@ -1,0 +1,531 @@
+{
+  "document_information": {
+    "document_type": "digital_pdf",
+    "file": "/tmp/tmpqz60y8f5/page_2.pdf",
+    "total_pages": 1,
+    "pdf_version": "PDF 1.7",
+    "is_encrypted": false
+  },
+  "overall_rule_based_status": "no_significant_rule_findings",
+  "transaction_summary": {
+    "transaction_table_status": "not_present",
+    "transaction_table_detected": false,
+    "total_transactions": null,
+    "total_credit": null,
+    "total_debit": null,
+    "opening_balance_inferred": null,
+    "closing_balance": null,
+    "net_movement": null
+  },
+  "analysis_summary": {
+    "transaction_validation": {
+      "checks_performed": [
+        "Transaction-table detection",
+        "Transaction row extraction when transaction rows are present",
+        "Missing or invalid transaction values when applicable",
+        "Credit and debit aggregation when applicable",
+        "Running balance reconciliation when applicable",
+        "Inferred opening balance when applicable",
+        "Closing balance reconciliation when applicable"
+      ],
+      "status": "no_significant_findings",
+      "finding_count": 0,
+      "observations": [],
+      "metrics": {
+        "total_transactions": null,
+        "total_credit": null,
+        "total_debit": null,
+        "inferred_opening_balance": null,
+        "closing_balance": null,
+        "net_movement": null,
+        "extraction_status": "not_applicable",
+        "balance_status": "not_applicable",
+        "skipped_rows": 0,
+        "transaction_table_status": "not_present",
+        "transaction_table_detected": false,
+        "pages_with_transaction_tables": [],
+        "detected_tables": [],
+        "parsed_transaction_count": 0,
+        "unparsed_transaction_row_count": 0
+      }
+    },
+    "metadata_validation": {
+      "checks_performed": [
+        "PDF producer information",
+        "PDF creator information",
+        "Creation date",
+        "Modification date",
+        "Creation and modification date consistency"
+      ],
+      "status": "informational_findings",
+      "finding_count": 3,
+      "observations": [
+        {
+          "severity": "info",
+          "message": "PDF producer information is missing",
+          "evidence": {
+            "producer": "",
+            "creator": "",
+            "creation_date": null,
+            "modification_date": null
+          }
+        },
+        {
+          "severity": "info",
+          "message": "PDF creation date is missing or unreadable",
+          "evidence": {
+            "producer": "",
+            "creator": "",
+            "creation_date": null,
+            "modification_date": null
+          }
+        },
+        {
+          "severity": "info",
+          "message": "PDF modification date is missing or unreadable",
+          "evidence": {
+            "producer": "",
+            "creator": "",
+            "creation_date": null,
+            "modification_date": null
+          }
+        }
+      ],
+      "metrics": {
+        "producer": "",
+        "creator": "",
+        "creation_date": null,
+        "modification_date": null,
+        "metadata_fields_available": [
+          "author",
+          "creationDate",
+          "creator",
+          "encryption",
+          "format",
+          "keywords",
+          "modDate",
+          "producer",
+          "subject",
+          "title",
+          "trapped"
+        ]
+      }
+    },
+    "font_validation": {
+      "checks_performed": [
+        "Font usage and font frequency",
+        "Font size distribution",
+        "Text color distribution",
+        "Rare or uncommon fonts",
+        "Financial amount font consistency by approximate column",
+        "Financial amount font comparison with same-row surrounding text",
+        "PDF font resource embedding and subset inspection"
+      ],
+      "status": "no_significant_findings",
+      "finding_count": 0,
+      "observations": [],
+      "metrics": {
+        "font_count": 3,
+        "font_size_count": 7,
+        "text_color_count": 4,
+        "rare_font_count": 0,
+        "financial_column_groups_checked": 2,
+        "financial_amounts_with_same_row_font_mismatch": 0,
+        "font_resource_count": 3,
+        "embedded_font_resource_count": 3,
+        "unembedded_font_resource_count": 0,
+        "subset_font_resource_count": 3
+      }
+    },
+    "text_validation": {
+      "checks_performed": [
+        "Overlapping text span detection"
+      ],
+      "status": "informational_findings",
+      "finding_count": 1,
+      "observations": [
+        {
+          "severity": "info",
+          "message": "Overlapping text spans were detected. These may be caused by normal PDF text layout and require visual review.",
+          "evidence": {
+            "overlap_count": 1,
+            "overlapping_text": [
+              {
+                "page": 1,
+                "text_1": "Page  of",
+                "text_2": "2",
+                "position_1": [
+                  "538.28",
+                  "760.68",
+                  "568.79",
+                  "767.43"
+                ],
+                "position_2": [
+                  "555.49",
+                  "760.68",
+                  "559.48",
+                  "767.43"
+                ],
+                "overlap_ratio": 1.0
+              }
+            ]
+          }
+        }
+      ],
+      "metrics": {
+        "overlapping_text_count": 1
+      }
+    },
+    "annotation_validation": {
+      "checks_performed": [
+        "PDF annotation detection",
+        "Annotation type and position inspection",
+        "Annotation overlap with financial amount text"
+      ],
+      "status": "informational_findings",
+      "finding_count": 1,
+      "observations": [
+        {
+          "severity": "info",
+          "message": "PDF annotations were detected. Their actual appearance should be reviewed.",
+          "evidence": {
+            "count": 11,
+            "annotations": [
+              {
+                "page": 1,
+                "type": "Ink",
+                "author": "",
+                "content": "",
+                "date": "",
+                "modification_date": "",
+                "position": [
+                  "13.07",
+                  "167.46",
+                  "167.71",
+                  "189.71"
+                ],
+                "flags": 4,
+                "opacity": 1.0,
+                "appearance_available": null
+              },
+              {
+                "page": 1,
+                "type": "Ink",
+                "author": "",
+                "content": "",
+                "date": "",
+                "modification_date": "",
+                "position": [
+                  "14.27",
+                  "176.46",
+                  "172.27",
+                  "199.9"
+                ],
+                "flags": 4,
+                "opacity": 1.0,
+                "appearance_available": null
+              },
+              {
+                "page": 1,
+                "type": "Ink",
+                "author": "",
+                "content": "",
+                "date": "",
+                "modification_date": "",
+                "position": [
+                  "12.47",
+                  "190.89",
+                  "174.65",
+                  "211.89"
+                ],
+                "flags": 4,
+                "opacity": 1.0,
+                "appearance_available": null
+              },
+              {
+                "page": 1,
+                "type": "Ink",
+                "author": "",
+                "content": "",
+                "date": "",
+                "modification_date": "",
+                "position": [
+                  "14.26",
+                  "202.86",
+                  "75.51",
+                  "225.1"
+                ],
+                "flags": 4,
+                "opacity": 1.0,
+                "appearance_available": null
+              },
+              {
+                "page": 1,
+                "type": "Ink",
+                "author": "",
+                "content": "",
+                "date": "",
+                "modification_date": "",
+                "position": [
+                  "316.34",
+                  "149.45",
+                  "447.8",
+                  "172.29"
+                ],
+                "flags": 4,
+                "opacity": 1.0,
+                "appearance_available": null
+              },
+              {
+                "_remaining_items": 6
+              }
+            ]
+          }
+        }
+      ],
+      "metrics": {
+        "annotation_count": 11,
+        "annotation_types": {
+          "Ink": 11
+        }
+      }
+    },
+    "image_validation": {
+      "checks_performed": [
+        "Embedded image detection",
+        "Image dimensions and page position",
+        "Image page coverage",
+        "Image overlap with financial amount text"
+      ],
+      "status": "no_significant_findings",
+      "finding_count": 0,
+      "observations": [],
+      "metrics": {
+        "image_count": 5,
+        "large_image_coverage_findings": 0
+      }
+    },
+    "document_structure_validation": {
+      "checks_performed": [
+        "Page count and page dimensions",
+        "Page rotation and page structure",
+        "Text presence and character count",
+        "Links and annotation counts"
+      ],
+      "status": "no_significant_findings",
+      "finding_count": 0,
+      "observations": [],
+      "metrics": {
+        "page_count": 1,
+        "page_dimensions": [
+          {
+            "page": 1,
+            "width": 595.28,
+            "height": 841.88,
+            "rotation": 0
+          }
+        ]
+      }
+    },
+    "embedded_file_validation": {
+      "checks_performed": [
+        "Embedded file presence",
+        "Embedded file name, size and checksum"
+      ],
+      "status": "no_significant_findings",
+      "finding_count": 0,
+      "observations": [],
+      "metrics": {
+        "embedded_file_count": 0
+      }
+    },
+    "signature_validation": {
+      "checks_performed": [
+        "PDF signature form-field detection"
+      ],
+      "status": "no_significant_findings",
+      "finding_count": 0,
+      "observations": [],
+      "metrics": {
+        "signature_field_count": 0,
+        "cryptographic_validation_performed": false
+      }
+    }
+  },
+  "validation_summary": {
+    "total_findings": 5,
+    "severity_counts": {
+      "info": 5
+    }
+  },
+  "validation_findings": [
+    {
+      "category": "metadata",
+      "severity": "info",
+      "message": "PDF producer information is missing",
+      "evidence": {
+        "producer": "",
+        "creator": "",
+        "creation_date": null,
+        "modification_date": null
+      }
+    },
+    {
+      "category": "metadata",
+      "severity": "info",
+      "message": "PDF creation date is missing or unreadable",
+      "evidence": {
+        "producer": "",
+        "creator": "",
+        "creation_date": null,
+        "modification_date": null
+      }
+    },
+    {
+      "category": "metadata",
+      "severity": "info",
+      "message": "PDF modification date is missing or unreadable",
+      "evidence": {
+        "producer": "",
+        "creator": "",
+        "creation_date": null,
+        "modification_date": null
+      }
+    },
+    {
+      "category": "annotations",
+      "severity": "info",
+      "message": "PDF annotations were detected. Their actual appearance should be reviewed.",
+      "evidence": {
+        "count": 11,
+        "annotations": [
+          {
+            "page": 1,
+            "type": "Ink",
+            "author": "",
+            "content": "",
+            "date": "",
+            "modification_date": "",
+            "position": [
+              "13.07",
+              "167.46",
+              "167.71",
+              "189.71"
+            ],
+            "flags": 4,
+            "opacity": 1.0,
+            "appearance_available": null
+          },
+          {
+            "page": 1,
+            "type": "Ink",
+            "author": "",
+            "content": "",
+            "date": "",
+            "modification_date": "",
+            "position": [
+              "14.27",
+              "176.46",
+              "172.27",
+              "199.9"
+            ],
+            "flags": 4,
+            "opacity": 1.0,
+            "appearance_available": null
+          },
+          {
+            "page": 1,
+            "type": "Ink",
+            "author": "",
+            "content": "",
+            "date": "",
+            "modification_date": "",
+            "position": [
+              "12.47",
+              "190.89",
+              "174.65",
+              "211.89"
+            ],
+            "flags": 4,
+            "opacity": 1.0,
+            "appearance_available": null
+          },
+          {
+            "page": 1,
+            "type": "Ink",
+            "author": "",
+            "content": "",
+            "date": "",
+            "modification_date": "",
+            "position": [
+              "14.26",
+              "202.86",
+              "75.51",
+              "225.1"
+            ],
+            "flags": 4,
+            "opacity": 1.0,
+            "appearance_available": null
+          },
+          {
+            "page": 1,
+            "type": "Ink",
+            "author": "",
+            "content": "",
+            "date": "",
+            "modification_date": "",
+            "position": [
+              "316.34",
+              "149.45",
+              "447.8",
+              "172.29"
+            ],
+            "flags": 4,
+            "opacity": 1.0,
+            "appearance_available": null
+          },
+          {
+            "_remaining_items": 6
+          }
+        ]
+      }
+    },
+    {
+      "category": "text_overlap",
+      "severity": "info",
+      "message": "Overlapping text spans were detected. These may be caused by normal PDF text layout and require visual review.",
+      "evidence": {
+        "overlap_count": 1,
+        "overlapping_text": [
+          {
+            "page": 1,
+            "text_1": "Page  of",
+            "text_2": "2",
+            "position_1": [
+              "538.28",
+              "760.68",
+              "568.79",
+              "767.43"
+            ],
+            "position_2": [
+              "555.49",
+              "760.68",
+              "559.48",
+              "767.43"
+            ],
+            "overlap_ratio": 1.0
+          }
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "Rule-based findings are indicators and do not independently prove tampering.",
+    "Metadata can be modified and cannot establish document provenance.",
+    "Font differences, embedded-font status, subset-font names and text overlaps are indicators only; they require interpretation in the context of document layout and do not independently prove tampering.",
+    "Annotation or image overlap requires visual inspection.",
+    "A balanced transaction sequence does not prove that individual transaction values are authentic.",
+    "Signature field detection does not verify cryptographic signature validity.",
+    "This analysis does not establish whether the PDF was issued by the bank."
+  ]
+}

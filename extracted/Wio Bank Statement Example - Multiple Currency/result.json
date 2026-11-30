@@ -1,0 +1,1183 @@
+{
+  "source_file": "Wio Bank Statement Example - Multiple Currency.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "document_type": "bank_statement",
+      "fields": [
+        {
+          "label": "ACCOUNT HOLDER",
+          "value": ""
+        },
+        {
+          "label": "ADDRESS",
+          "value": "Burj Khalifa, Dubai, United Arab Emirates"
+        },
+        {
+          "label": "STATEMENT PERIOD",
+          "value": "FROM 01/04/2024 TO 30/04/2024"
+        },
+        {
+          "label": "ACCOUNT IBAN",
+          "value": ""
+        },
+        {
+          "label": "CLOSING BALANCE",
+          "value": "20,683.37 AED"
+        },
+        {
+          "label": "CLOSING BALANCE",
+          "value": "22.76 GBP"
+        },
+        {
+          "label": "CLOSING BALANCE",
+          "value": "21.12 USD"
+        },
+        {
+          "label": "CLOSING BALANCE",
+          "value": "0 EUR"
+        },
+        {
+          "label": "PAGE NUMBER",
+          "value": "1 of 7"
+        }
+      ],
+      "tables": [
+        {
+          "title": "Summary of Accounts",
+          "page": 1,
+          "columns": [
+            "ACCOUNT IBAN",
+            "CLOSING BALANCE"
+          ],
+          "rows": [
+            [
+              "",
+              "20,683.37 AED"
+            ],
+            [
+              "",
+              "22.76 GBP"
+            ],
+            [
+              "",
+              "21.12 USD"
+            ],
+            [
+              "",
+              "0 EUR"
+            ]
+          ]
+        }
+      ],
+      "other_text": "Please review this account statement and notify the Bank of any discrepancy within thirty (30) days of receiving it, failing which the account statement shall be deemed to be correct (subject to the Bank's right to rectify any error) and accepted by you\n\n(( ﻳﻮﻣ ً ﺎ ﻣﻦ ﺍﺳﺘﻼﻣﻪ ، ﻭﺇﻻ ﺳﻴﺘﻢ ﺍﻋﺘﺒﺎﺭ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﺻﺤﻴﺤ ً ﺎ )ﻋﻠﻰ ﺍﻥ ﻳﺤﺘﻔﻆ ﺍﻟﺒﻨﻚ ﺑﺤﻘﻪ ﻓﻲ ﺗﺼﺤﻴﺢ ﺃﻱ ﺧﻄﺄ30) ﺍﻟﺮﺟﺎﺀ ﻣﺮﺍﺟﻌﺔ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﻫﺬﺍ ﻭﺇﺑﻼﻍ ﺍﻟﺒﻨﻚ ﺑﺄﻱ ﺍﺧﺘﻼﻑ ﺧﻼﻝ ﺛﻼﺛﻴﻦ ﻭﻣﻘﺒﻮﻟ ً ﺎ ﻣﻦ ﻗﺒﻠﻚ.\n\nThis is a digital stamp and does not require signature.\n\n© 2024 Wio Bank PJSC, PO Box 112437, Abu Dhabi\nWio Bank Standard Terms and Conditions are applicable\n\n، ﺃﺑﻮﻇﺒﻲ112437 ﻭﻳﻮ ﺑﻨﻚ ﺵ. ﻡ. ﻉ. ، ﺹ.ﺏ\nﺗﻨﻄﺒﻖ ﺷﺮﻭﻁ ﻭﺃﺣﻜﺎﻡ ﻭﺑﻨﻚ ﺍﻟﻘﻴﺎﺳﻴﺔ"
+    },
+    {
+      "page": 2,
+      "document_type": "bank_statement",
+      "fields": [
+        {
+          "label": "ACCOUNT HOLDER NAME",
+          "value": ""
+        },
+        {
+          "label": "ACCOUNT TYPE",
+          "value": "Current"
+        },
+        {
+          "label": "CURRENCY",
+          "value": "AED"
+        },
+        {
+          "label": "ACCOUNT NAME",
+          "value": ""
+        },
+        {
+          "label": "ACCOUNT NUMBER",
+          "value": ""
+        },
+        {
+          "label": "IBAN",
+          "value": ""
+        },
+        {
+          "label": "OPENING BALANCE",
+          "value": "42,966.41"
+        },
+        {
+          "label": "CLOSING BALANCE",
+          "value": "20,683.37"
+        },
+        {
+          "label": "Period",
+          "value": "FROM 01/04/2024 TO 30/04/2024"
+        },
+        {
+          "label": "Address",
+          "value": "Dubai, United Arab Emirates"
+        }
+      ],
+      "tables": [
+        {
+          "title": "",
+          "page": 2,
+          "columns": [
+            "Date",
+            "Ref. Number",
+            "Description",
+            "Amount (Incl. VAT)",
+            "Balance (AED)"
+          ],
+          "rows": [
+            [
+              "01/04/2024",
+              "P012470803",
+              "Salary_transfer transaction",
+              "-42,000",
+              "966.41"
+            ],
+            [
+              "02/04/2024",
+              "P112593077",
+              "To OBC DOWNTOWN BUSINESS CENTER LLC",
+              "-167.48",
+              "798.93"
+            ],
+            [
+              "02/04/2024",
+              "P112593403",
+              "USD to AED",
+              "2,099.99",
+              "2,898.92"
+            ],
+            [
+              "02/04/2024",
+              "P112593555",
+              "To SUFYAN TAWFIQ SUFYAN ABU AL SOUD",
+              "-2,867",
+              "31.92"
+            ],
+            [
+              "04/04/2024",
+              "P012882696",
+              "From Efroyim Hecht",
+              "90,000",
+              "90,031.92"
+            ],
+            [
+              "04/04/2024",
+              "P212863754",
+              "AED to USD",
+              "-18,365",
+              "71,666.92"
+            ],
+            [
+              "04/04/2024",
+              "P012889845",
+              "AED to USD",
+              "-22,038",
+              "49,628.92"
+            ],
+            [
+              "08/04/2024",
+              "P213250445",
+              "AED to USD",
+              "-22,000",
+              "27,628.92"
+            ],
+            [
+              "10/04/2024",
+              "P213028150",
+              "St regis bal harbour",
+              "-16,988.52",
+              "10,640.4"
+            ],
+            [
+              "10/04/2024",
+              "P213459009",
+              "Foreign exchange transaction fee",
+              "-339.77",
+              "10,300.63"
+            ],
+            [
+              "15/04/2024",
+              "P213545344",
+              "Ionos cloud ltd",
+              "-112.32",
+              "10,188.31"
+            ],
+            [
+              "15/04/2024",
+              "P213797622",
+              "Foreign exchange transaction fee",
+              "-2.24",
+              "10,186.07"
+            ],
+            [
+              "16/04/2024",
+              "P113956571",
+              "From HW CAPITAL INVESTMENTS SPV LIMITED",
+              "69,973.75",
+              "80,159.82"
+            ],
+            [
+              "16/04/2024",
+              "P013992801",
+              "AED to USD",
+              "-62,441",
+              "17,718.82"
+            ],
+            [
+              "18/04/2024",
+              "P114183344",
+              "From HW CAPITAL INVESTMENTS SPV LIMITED",
+              "150,000",
+              "167,718.82"
+            ]
+          ]
+        }
+      ],
+      "other_text": "Please review this account statement and notify the Bank of any discrepancy within thirty (30) days of receiving it, failing which the account statement shall be deemed to be correct (subject to the Bank's right to rectify any error) and accepted by you\n(( ﻳﻮﻣ ً ﺎ ﻣﻦ ﺍﺳﺘﻼﻣﻪ ، ﻭﺇﻻ ﺳﻴﺘﻢ ﺍﻋﺘﺒﺎﺭ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﺻﺤﻴﺤ ً ﺎ )ﻋﻠﻰ ﺍﻥ ﻳﺤﺘﻔﻆ ﺍﻟﺒﻨﻚ ﺑﺤﻘﻪ ﻓﻲ ﺗﺼﺤﻴﺢ ﺃﻱ ﺧﻄﺄ30) ﺍﻟﺮﺟﺎﺀ ﻣﺮﺍﺟﻌﺔ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﻫﺬﺍ ﻭﺇﺑﻼﻍ ﺍﻟﺒﻨﻚ ﺑﺄﻱ ﺍﺧﺘﻼﻑ ﺧﻼﻝ ﺛﻼﺛﻴﻦ\nﻭﻣﻘﺒﻮﻟ ً ﺎ ﻣﻦ ﻗﺒﻠﻚ.\nPage 2 of 7\nThis is a digital stamp and does not require signature.\n© 2024 Wio Bank PJSC, PO Box 112437, Abu Dhabi\nWio Bank Standard Terms and Conditions are applicable\n، ﺃﺑﻮﻇﺒﻲ112437 ﻭﻳﻮ ﺑﻨﻚ ﺵ. ﻡ. ﻉ. ، ﺹ.ﺏ\nﺗﻨﻄﺒﻖ ﺷﺮﻭﻁ ﻭﺃﺣﻜﺎﻡ ﻭﺑﻨﻚ ﺍﻟﻘﻴﺎﺳﻴﺔ"
+    },
+    {
+      "page": 3,
+      "document_type": "bank_statement",
+      "fields": [
+        {
+          "label": "ACCOUNT TYPE",
+          "value": "Current"
+        },
+        {
+          "label": "BANK NAME",
+          "value": "Wio Bank PJSC"
+        },
+        {
+          "label": "ADDRESS",
+          "value": "PO Box 112437, Abu Dhabi"
+        },
+        {
+          "label": "PAGE NUMBER",
+          "value": "3 of 7"
+        }
+      ],
+      "tables": [
+        {
+          "title": "",
+          "page": 3,
+          "columns": [
+            "Date",
+            "Ref. Number",
+            "Description",
+            "Amount (Incl. VAT)",
+            "Balance (AED)"
+          ],
+          "rows": [
+            [
+              "18/04/2024",
+              "P214215959",
+              "To Efroyim Hecht",
+              "-65,000",
+              "102,718.82"
+            ],
+            [
+              "20/04/2024",
+              "P213977612",
+              "Ionos cloud ltd",
+              "-6.89",
+              "102,711.93"
+            ],
+            [
+              "20/04/2024",
+              "P214339851",
+              "Foreign exchange transaction fee",
+              "-0.13",
+              "102,711.8"
+            ],
+            [
+              "21/04/2024",
+              "P214488002",
+              "AED to USD",
+              "-18,365",
+              "84,346.8"
+            ],
+            [
+              "24/04/2024",
+              "P114739249",
+              "Subscription fee for Apr 2024",
+              "-249",
+              "84,097.8"
+            ],
+            [
+              "25/04/2024",
+              "P114948926",
+              "To Efroyim Hecht",
+              "-40,000",
+              "44,097.8"
+            ],
+            [
+              "26/04/2024",
+              "P114992532",
+              "AED to GBP",
+              "-23,311.75",
+              "20,786.05"
+            ],
+            [
+              "26/04/2024",
+              "P215048512",
+              "AED to GBP",
+              "-102.68",
+              "20,683.37"
+            ]
+          ]
+        }
+      ],
+      "other_text": "Please review this account statement and notify the Bank of any discrepancy within thirty (30) days of receiving it, failing which the account statement shall be deemed to be correct (subject to the Bank's right to rectify any error) and accepted by you\n\n(( ﻳﻮﻣ ً ﺎ ﻣﻦ ﺍﺳﺘﻼﻣﻪ ، ﻭﺇﻻ ﺳﻴﺘﻢ ﺍﻋﺘﺒﺎﺭ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﺻﺤﻴﺤ ً ﺎ )ﻋﻠﻰ ﺍﻥ ﻳﺤﺘﻔﻆ ﺍﻟﺒﻨﻚ ﺑﺤﻘﻪ ﻓﻲ ﺗﺼﺤﻴﺢ ﺃﻱ ﺧﻄﺄ30) ﺍﻟﺮﺟﺎﺀ ﻣﺮﺍﺟﻌﺔ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﻫﺬﺍ ﻭﺇﺑﻼﻍ ﺍﻟﺒﻨﻚ ﺑﺄﻱ ﺍﺧﺘﻼﻑ ﺧﻼﻝ ﺛﻼﺛﻴﻦ\n\nﻭﻣﻘﺒﻮﻟ ً ﺎ ﻣﻦ ﻗﺒﻠﻚ.\n\nThis is a digital stamp and does not require signature.\n\n© 2024 Wio Bank PJSC, PO Box 112437, Abu Dhabi\nWio Bank Standard Terms and Conditions are applicable\n\n، ﺃﺑﻮﻇﺒﻲ112437 ﻭﻳﻮ ﺑﻨﻚ ﺵ. ﻡ. ﻉ. ، ﺹ.ﺏ\n\nﺗﻨﻄﺒﻖ ﺷﺮﻭﻁ ﻭﺃﺣﻜﺎﻡ ﻭﻳﻮ ﺑﻨﻚ ﺍﻟﻘﻴﺎﺳﻴﺔ"
+    },
+    {
+      "page": 4,
+      "document_type": "bank_statement",
+      "fields": [
+        {
+          "label": "ACCOUNT HOLDER NAME",
+          "value": ""
+        },
+        {
+          "label": "ACCOUNT TYPE",
+          "value": "Current"
+        },
+        {
+          "label": "CURRENCY",
+          "value": "GBP"
+        },
+        {
+          "label": "ACCOUNT NAME",
+          "value": ""
+        },
+        {
+          "label": "ACCOUNT NUMBER",
+          "value": ""
+        },
+        {
+          "label": "IBAN",
+          "value": ""
+        },
+        {
+          "label": "OPENING BALANCE",
+          "value": "0"
+        },
+        {
+          "label": "CLOSING BALANCE",
+          "value": "22.76"
+        },
+        {
+          "label": "Period",
+          "value": "FROM 01/04/2024 TO 30/04/2024"
+        },
+        {
+          "label": "Address",
+          "value": "Dubai, United Arab Emirates"
+        },
+        {
+          "label": "Page Number",
+          "value": "4 of 7"
+        }
+      ],
+      "tables": [
+        {
+          "title": "",
+          "page": 4,
+          "columns": [
+            "Date",
+            "Ref. Number",
+            "Description",
+            "Amount (Incl. VAT)",
+            "Balance (GBP)"
+          ],
+          "rows": [
+            [
+              "26/04/2024",
+              "P114992533",
+              "AED to GBP",
+              "5,000",
+              "5,000"
+            ],
+            [
+              "26/04/2024",
+              "P215048513",
+              "AED to GBP",
+              "22",
+              "5,022"
+            ],
+            [
+              "26/04/2024",
+              "P215049546",
+              "To HCVL GBP",
+              "-5,000",
+              "22"
+            ],
+            [
+              "26/04/2024",
+              "P215053739",
+              "Swift International Transaction Fee",
+              "-21.53",
+              "0.47"
+            ],
+            [
+              "26/04/2024",
+              "P215067032",
+              "EUR to GBP",
+              "22.29",
+              "22.76"
+            ]
+          ]
+        }
+      ],
+      "other_text": "Please review this account statement and notify the Bank of any discrepancy within thirty (30) days of receiving it, failing which the account statement shall be deemed to be correct (subject to the Bank's right to rectify any error) and accepted by you\n\n(( ﻳﻮﻣ ً ﺎ ﻣﻦ ﺍﺳﺘﻼﻣﻪ ، ﻭﺇﻻ ﺳﻴﺘﻢ ﺍﻋﺘﺒﺎﺭ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﺻﺤﻴﺤ ً ﺎ )ﻋﻠﻰ ﺍﻥ ﻳﺤﺘﻔﻆ ﺍﻟﺒﻨﻚ ﺑﺤﻘﻪ ﻓﻲ ﺗﺼﺤﻴﺢ ﺃﱁ ﺧﻄﺄ30) ﺍﻟﺮﺟﺎﺀ ﻣﺮﺍﺟﻌﺔ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﻫﺬﺍ ﻭﺇﺑﻼﻍ ﺍﻟﺒﻨﻚ ﺑﺄﱁ ﺍﺧﺘﻼﻑ ﺧﻼﻝ ﺛﻼﺛﻴﻦ\n\nﻭﻣﻘﺒﻮﻟ ً ﺎ ﻣﻦ ﻗﺒﻠﻚ.\n\nThis is a digital stamp and does not require signature.\n\n© 2024 Wio Bank PJSC, PO Box 112437, Abu Dhabi\nWio Bank Standard Terms and Conditions are applicable\n\n، ﺃﺑﻮﻇﺒﻲ112437 ﻭﻳﻮ ﺑﻨﻚ ﺵ. ﻡ. ﻉ. ، ﺹ.ﺏ\nﺗﻨﻄﺒﻖ ﺷﺮﻭﻁ ﻭﺃﺣﻜﺎﻡ ﻭﻳﻮ ﺑﻨﻚ ﺍﻟﻘﻴﺎﺳﻴﺔ"
+    },
+    {
+      "page": 5,
+      "document_type": "bank_statement",
+      "fields": [
+        {
+          "label": "ACCOUNT HOLDER NAME",
+          "value": ""
+        },
+        {
+          "label": "ACCOUNT TYPE",
+          "value": "Current"
+        },
+        {
+          "label": "CURRENCY",
+          "value": "USD"
+        },
+        {
+          "label": "ACCOUNT NAME",
+          "value": ""
+        },
+        {
+          "label": "ACCOUNT NUMBER",
+          "value": ""
+        },
+        {
+          "label": "OPENING BALANCE",
+          "value": "7,733.64"
+        },
+        {
+          "label": "CLOSING BALANCE",
+          "value": "21.12"
+        },
+        {
+          "label": "Period",
+          "value": "FROM 01/04/2024 TO 30/04/2024"
+        },
+        {
+          "label": "Location",
+          "value": "Dubai, United Arab Emirates"
+        },
+        {
+          "label": "Page Number",
+          "value": "5 of 7"
+        }
+      ],
+      "tables": [
+        {
+          "title": "Transaction Details",
+          "page": 5,
+          "columns": [
+            "Date",
+            "Ref. Number",
+            "Description",
+            "Amount (Incl. VAT)",
+            "Balance (USD)"
+          ],
+          "rows": [
+            [
+              "02/04/2024",
+              "P112593402",
+              "USD to AED",
+              "-571.97",
+              "7,161.67"
+            ],
+            [
+              "02/04/2024",
+              "P112593739",
+              "To Vitali Tal Yampolsky",
+              "-6,250",
+              "911.67"
+            ],
+            [
+              "02/04/2024",
+              "P112594116",
+              "Swift International Transaction Fee",
+              "-23.1",
+              "888.57"
+            ],
+            [
+              "04/04/2024",
+              "P212863758",
+              "AED to USD",
+              "5,000",
+              "5,888.57"
+            ],
+            [
+              "04/04/2024",
+              "P112845248",
+              "To Efroyim Hecht Ltd",
+              "-5,000",
+              "888.57"
+            ],
+            [
+              "04/04/2024",
+              "P112845887",
+              "Swift International Transaction Fee",
+              "-23.1",
+              "865.47"
+            ],
+            [
+              "04/04/2024",
+              "P012889847",
+              "AED to USD",
+              "6,000",
+              "6,865.47"
+            ],
+            [
+              "04/04/2024",
+              "P212871095",
+              "To Vitali Tal Yampolsky",
+              "-6,250",
+              "615.47"
+            ],
+            [
+              "04/04/2024",
+              "P212871747",
+              "Swift International Transaction Fee",
+              "-7.35",
+              "608.12"
+            ],
+            [
+              "08/04/2024",
+              "P213250449",
+              "AED to USD",
+              "5,989.65",
+              "6,597.77"
+            ],
+            [
+              "08/04/2024",
+              "P213250528",
+              "To H CAPITAL VENTURES LIMITED",
+              "-6,500",
+              "97.77"
+            ],
+            [
+              "08/04/2024",
+              "P213250812",
+              "Swift International Transaction Fee",
+              "-7.35",
+              "90.42"
+            ],
+            [
+              "16/04/2024",
+              "P013992802",
+              "AED to USD",
+              "17,000",
+              "17,090.42"
+            ],
+            [
+              "16/04/2024",
+              "P013992924",
+              "To MS AVIATION UK LTD",
+              "-15,000",
+              "2,090.42"
+            ],
+            [
+              "16/04/2024",
+              "P013993474",
+              "Swift International Transaction Fee",
+              "-23.1",
+              "2,067.32"
+            ]
+          ]
+        }
+      ],
+      "other_text": "Please review this account statement and notify the Bank of any discrepancy within thirty (30) days of receiving it, failing which the account statement shall be deemed to be correct (subject to the Bank's right to rectify any error) and accepted by you\n(( ﻳﻮﻣ ً ﺎ ﻣﻦ ﺍﺳﺘﻼﻣﻪ ، ﻭﺇﻻ ﺳﻴﺘﻢ ﺍﻋﺘﺒﺎﺭ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﺻﺤﻴﺤ ً ﺎ )ﻋﻠﻰ ﺍﻥ ﻳﺤﺘﻔﻆ ﺍﻟﺒﻨﻚ ﺑﺤﻘﻪ ﻓﻲ ﺗﺼﺤﻴﺢ ﺃﻱ ﺧﻄﺄ30) ﺍﻟﺮﺟﺎﺀ ﻣﺮﺍﺟﻌﺔ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﻫﺬﺍ ﻭﺇﺑﻼﻍ ﺍﻟﺒﻨﻚ ﺑﺄﻱ ﺍﺧﺘﻼﻑ ﺧﻼﻝ ﺛﻼﺛﻴﻦ\nﻭﻣﻘﺒﻮﻟ ً ﺎ ﻣﻦ ﻗﺒﻠﻚ.\nThis is a digital stamp and does not require signature.\n© 2024 Wio Bank PJSC, PO Box 112437, Abu Dhabi\nWio Bank Standard Terms and Conditions are applicable\n، ﺃﺑﻮﻇﺒﻲ112437 ﻭﻳﻮ ﺑﻨﻚ ﺵ. ﻡ. ﻉ. ، ﺹ.ﺏ\nﺗﻨﻄﺒﻖ ﺷﺮﻭﻁ ﻭﺃﺣﻜﺎﻡ ﻭﻳﻮ ﺑﻨﻚ ﺍﻟﻘﻴﺎﺳﻴﺔ"
+    },
+    {
+      "page": 6,
+      "document_type": "bank_statement",
+      "fields": [
+        {
+          "label": "Bank Name",
+          "value": "Wio Business"
+        },
+        {
+          "label": "Bank Name (Arabic)",
+          "value": "بنك ويو"
+        },
+        {
+          "label": "Address",
+          "value": "PO Box 112437, Abu Dhabi"
+        },
+        {
+          "label": "Address (Arabic)",
+          "value": "، ص.ب. ، م.ع. ، 112437 أبو ظبي"
+        },
+        {
+          "label": "Page Number",
+          "value": "6 of 7"
+        }
+      ],
+      "tables": [
+        {
+          "title": "",
+          "page": 6,
+          "columns": [
+            "Date",
+            "Ref. Number",
+            "Description",
+            "Amount (Incl. VAT)",
+            "Balance (USD)"
+          ],
+          "rows": [
+            [
+              "18/04/2024",
+              "P213974056",
+              "To FRIENDS OF CHOSEN YESHIAS INC",
+              "-2,000",
+              "67.32"
+            ],
+            [
+              "18/04/2024",
+              "P214208314",
+              "Swift International Transaction Fee",
+              "-23.1",
+              "44.22"
+            ],
+            [
+              "21/04/2024",
+              "P214488006",
+              "AED to USD",
+              "5,000",
+              "5,044.22"
+            ],
+            [
+              "26/04/2024",
+              "P015028007",
+              "To Efroyim Hecht Ltd",
+              "-5,000",
+              "44.22"
+            ],
+            [
+              "26/04/2024",
+              "P015028092",
+              "Swift International Transaction Fee",
+              "-23.1",
+              "21.12"
+            ]
+          ]
+        }
+      ],
+      "other_text": "Please review this account statement and notify the Bank of any discrepancy within thirty (30) days of receiving it, failing which the account statement shall be deemed to be correct (subject to the Bank's right to rectify any error) and accepted by you\n\n(( ﻳﻮﻣ ً ﺎ ﻣﻦ ﺍﺳﺘﻼﻣﻪ ، ﻭﺇﻻ ﺳﻴﺘﻢ ﺍﻋﺘﺒﺎﺭ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﺻﺤﻴﺤ ً ﺎ )ﻋﻠﻰ ﺍﻥ ﻳﺤﺘﻔﻆ ﺍﻟﺒﻨﻚ ﺑﺤﻘﻪ ﻓﻲ ﺗﺼﺤﻴﺢ ﺃﻱ ﺧﻄﺄ30) ﺍﻟﺮﺟﺎﺀ ﻣﺮﺍﺟﻌﺔ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﻫﺬﺍ ﻭﺇﺑﻼﻍ ﺍﻟﺒﻨﻚ ﺑﺄﻱ ﺍﺧﺘﻼﻑ ﺧﻼﻝ ﺛﻼﺛﻴﻦ\nﻭﻣﻘﺒﻮﻟ ً ﺎ ﻣﻦ ﻗﺒﻠﻚ.\n\nThis is a digital stamp and does not require signature.\n\n© 2024 Wio Bank PJSC, PO Box 112437, Abu Dhabi\nWio Bank Standard Terms and Conditions are applicable\n\nﺗﻨﻄﺒﻖ ﺷﺮﻭﻁ ﻭﺃﺣﻜﺎﻡ ﻭﻳﻮ ﺑﻨﻚ ﺍﻟﻘﻴﺎﺳﻴﺔ"
+    },
+    {
+      "page": 7,
+      "document_type": "bank_statement",
+      "fields": [
+        {
+          "label": "ACCOUNT HOLDER NAME",
+          "value": ""
+        },
+        {
+          "label": "ACCOUNT TYPE",
+          "value": "Current"
+        },
+        {
+          "label": "CURRENCY",
+          "value": "EUR"
+        },
+        {
+          "label": "ACCOUNT NAME",
+          "value": ""
+        },
+        {
+          "label": "ACCOUNT NUMBER",
+          "value": ""
+        },
+        {
+          "label": "OPENING BALANCE",
+          "value": "26.67"
+        },
+        {
+          "label": "CLOSING BALANCE",
+          "value": "0"
+        },
+        {
+          "label": "Period",
+          "value": "FROM 01/04/2024 TO 30/04/2024"
+        },
+        {
+          "label": "Location",
+          "value": "Dubai, United Arab Emirates"
+        }
+      ],
+      "tables": [
+        {
+          "title": "",
+          "page": 7,
+          "columns": [
+            "Date",
+            "Ref. Number",
+            "Description",
+            "Amount (Incl. VAT)",
+            "Balance (EUR)"
+          ],
+          "rows": [
+            [
+              "26/04/2024",
+              "P215067031",
+              "EUR to GBP",
+              "-26.67",
+              "0"
+            ]
+          ]
+        }
+      ],
+      "other_text": "Please review this account statement and notify the Bank of any discrepancy within thirty (30) days of receiving it, failing which the account statement shall be deemed to be correct (subject to the Bank's right to rectify any error) and accepted by you\n\n(( ﻳﻮﻣ ً ﺎ ﻣﻦ ﺍﺳﺘﻼﻣﻪ ، ﻭﺇﻻ ﺳﻴﺘﻢ ﺍﻋﺘﺒﺎﺭ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﺻﺤﻴﺤ ً ﺎ )ﻋﻠﻰ ﺍﻥ ﻳﺤﺘﻔﻆ ﺍﻟﺒﻨﻚ ﺑﺤﻘﻪ ﻓﻲ ﺗﺼﺤﻴﺢ ﺃﻱ ﺧﻄﺄ30) ﺍﻟﺮﺟﺎﺀ ﻣﺮﺍﺟﻌﺔ ﻛﺸﻒ ﺍﻟﺤﺴﺎﺏ ﻫﺬﺍ ﻭﺇﺑﻼﻍ ﺍﻟﺒﻨﻚ ﺑﺄﻱ ﺍﺧﺘﻼﻑ ﺧﻼﻝ ﺛﻼﺛﻴﻦ\nﻭﻣﻘﺒﻮﻟ ً ﺎ ﻣﻦ ﻗﺒﻠﻚ.\n\nThis is a digital stamp and does not require signature.\n\n© 2024 Wio Bank PJSC, PO Box 112437, Abu Dhabi\nWio Bank Standard Terms and Conditions are applicable\n\n، ﺃﺑﻮﻇﺒﻲ112437 ﻭﻳﻮ ﺑﻨﻚ ﺵ. ﻡ. ﻉ. ، ﺹ.ﺏ\nﺗﻨﻄﺒﻖ ﺷﺮﻭﻁ ﻭﺃﺣﻜﺎﻡ ﻭﻳﻮ ﺑﻨﻚ ﺍﻟﻘﻴﺎﺳﻴﺔ\n\nPage 7 of 7"
+    }
+  ],
+  "merged_tables": [
+    {
+      "title": "Summary of Accounts",
+      "columns": [
+        "ACCOUNT IBAN",
+        "CLOSING BALANCE"
+      ],
+      "rows": [
+        [
+          "",
+          "20,683.37 AED"
+        ],
+        [
+          "",
+          "22.76 GBP"
+        ],
+        [
+          "",
+          "21.12 USD"
+        ],
+        [
+          "",
+          "0 EUR"
+        ]
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "title": "",
+      "columns": [
+        "Date",
+        "Ref. Number",
+        "Description",
+        "Amount (Incl. VAT)",
+        "Balance (AED)"
+      ],
+      "rows": [
+        [
+          "01/04/2024",
+          "P012470803",
+          "Salary_transfer transaction",
+          "-42,000",
+          "966.41"
+        ],
+        [
+          "02/04/2024",
+          "P112593077",
+          "To OBC DOWNTOWN BUSINESS CENTER LLC",
+          "-167.48",
+          "798.93"
+        ],
+        [
+          "02/04/2024",
+          "P112593403",
+          "USD to AED",
+          "2,099.99",
+          "2,898.92"
+        ],
+        [
+          "02/04/2024",
+          "P112593555",
+          "To SUFYAN TAWFIQ SUFYAN ABU AL SOUD",
+          "-2,867",
+          "31.92"
+        ],
+        [
+          "04/04/2024",
+          "P012882696",
+          "From Efroyim Hecht",
+          "90,000",
+          "90,031.92"
+        ],
+        [
+          "04/04/2024",
+          "P212863754",
+          "AED to USD",
+          "-18,365",
+          "71,666.92"
+        ],
+        [
+          "04/04/2024",
+          "P012889845",
+          "AED to USD",
+          "-22,038",
+          "49,628.92"
+        ],
+        [
+          "08/04/2024",
+          "P213250445",
+          "AED to USD",
+          "-22,000",
+          "27,628.92"
+        ],
+        [
+          "10/04/2024",
+          "P213028150",
+          "St regis bal harbour",
+          "-16,988.52",
+          "10,640.4"
+        ],
+        [
+          "10/04/2024",
+          "P213459009",
+          "Foreign exchange transaction fee",
+          "-339.77",
+          "10,300.63"
+        ],
+        [
+          "15/04/2024",
+          "P213545344",
+          "Ionos cloud ltd",
+          "-112.32",
+          "10,188.31"
+        ],
+        [
+          "15/04/2024",
+          "P213797622",
+          "Foreign exchange transaction fee",
+          "-2.24",
+          "10,186.07"
+        ],
+        [
+          "16/04/2024",
+          "P113956571",
+          "From HW CAPITAL INVESTMENTS SPV LIMITED",
+          "69,973.75",
+          "80,159.82"
+        ],
+        [
+          "16/04/2024",
+          "P013992801",
+          "AED to USD",
+          "-62,441",
+          "17,718.82"
+        ],
+        [
+          "18/04/2024",
+          "P114183344",
+          "From HW CAPITAL INVESTMENTS SPV LIMITED",
+          "150,000",
+          "167,718.82"
+        ],
+        [
+          "18/04/2024",
+          "P214215959",
+          "To Efroyim Hecht",
+          "-65,000",
+          "102,718.82"
+        ],
+        [
+          "20/04/2024",
+          "P213977612",
+          "Ionos cloud ltd",
+          "-6.89",
+          "102,711.93"
+        ],
+        [
+          "20/04/2024",
+          "P214339851",
+          "Foreign exchange transaction fee",
+          "-0.13",
+          "102,711.8"
+        ],
+        [
+          "21/04/2024",
+          "P214488002",
+          "AED to USD",
+          "-18,365",
+          "84,346.8"
+        ],
+        [
+          "24/04/2024",
+          "P114739249",
+          "Subscription fee for Apr 2024",
+          "-249",
+          "84,097.8"
+        ],
+        [
+          "25/04/2024",
+          "P114948926",
+          "To Efroyim Hecht",
+          "-40,000",
+          "44,097.8"
+        ],
+        [
+          "26/04/2024",
+          "P114992532",
+          "AED to GBP",
+          "-23,311.75",
+          "20,786.05"
+        ],
+        [
+          "26/04/2024",
+          "P215048512",
+          "AED to GBP",
+          "-102.68",
+          "20,683.37"
+        ]
+      ],
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "title": "",
+      "columns": [
+        "Date",
+        "Ref. Number",
+        "Description",
+        "Amount (Incl. VAT)",
+        "Balance (GBP)"
+      ],
+      "rows": [
+        [
+          "26/04/2024",
+          "P114992533",
+          "AED to GBP",
+          "5,000",
+          "5,000"
+        ],
+        [
+          "26/04/2024",
+          "P215048513",
+          "AED to GBP",
+          "22",
+          "5,022"
+        ],
+        [
+          "26/04/2024",
+          "P215049546",
+          "To HCVL GBP",
+          "-5,000",
+          "22"
+        ],
+        [
+          "26/04/2024",
+          "P215053739",
+          "Swift International Transaction Fee",
+          "-21.53",
+          "0.47"
+        ],
+        [
+          "26/04/2024",
+          "P215067032",
+          "EUR to GBP",
+          "22.29",
+          "22.76"
+        ]
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "title": "Transaction Details",
+      "columns": [
+        "Date",
+        "Ref. Number",
+        "Description",
+        "Amount (Incl. VAT)",
+        "Balance (USD)"
+      ],
+      "rows": [
+        [
+          "02/04/2024",
+          "P112593402",
+          "USD to AED",
+          "-571.97",
+          "7,161.67"
+        ],
+        [
+          "02/04/2024",
+          "P112593739",
+          "To Vitali Tal Yampolsky",
+          "-6,250",
+          "911.67"
+        ],
+        [
+          "02/04/2024",
+          "P112594116",
+          "Swift International Transaction Fee",
+          "-23.1",
+          "888.57"
+        ],
+        [
+          "04/04/2024",
+          "P212863758",
+          "AED to USD",
+          "5,000",
+          "5,888.57"
+        ],
+        [
+          "04/04/2024",
+          "P112845248",
+          "To Efroyim Hecht Ltd",
+          "-5,000",
+          "888.57"
+        ],
+        [
+          "04/04/2024",
+          "P112845887",
+          "Swift International Transaction Fee",
+          "-23.1",
+          "865.47"
+        ],
+        [
+          "04/04/2024",
+          "P012889847",
+          "AED to USD",
+          "6,000",
+          "6,865.47"
+        ],
+        [
+          "04/04/2024",
+          "P212871095",
+          "To Vitali Tal Yampolsky",
+          "-6,250",
+          "615.47"
+        ],
+        [
+          "04/04/2024",
+          "P212871747",
+          "Swift International Transaction Fee",
+          "-7.35",
+          "608.12"
+        ],
+        [
+          "08/04/2024",
+          "P213250449",
+          "AED to USD",
+          "5,989.65",
+          "6,597.77"
+        ],
+        [
+          "08/04/2024",
+          "P213250528",
+          "To H CAPITAL VENTURES LIMITED",
+          "-6,500",
+          "97.77"
+        ],
+        [
+          "08/04/2024",
+          "P213250812",
+          "Swift International Transaction Fee",
+          "-7.35",
+          "90.42"
+        ],
+        [
+          "16/04/2024",
+          "P013992802",
+          "AED to USD",
+          "17,000",
+          "17,090.42"
+        ],
+        [
+          "16/04/2024",
+          "P013992924",
+          "To MS AVIATION UK LTD",
+          "-15,000",
+          "2,090.42"
+        ],
+        [
+          "16/04/2024",
+          "P013993474",
+          "Swift International Transaction Fee",
+          "-23.1",
+          "2,067.32"
+        ],
+        [
+          "18/04/2024",
+          "P213974056",
+          "To FRIENDS OF CHOSEN YESHIAS INC",
+          "-2,000",
+          "67.32"
+        ],
+        [
+          "18/04/2024",
+          "P214208314",
+          "Swift International Transaction Fee",
+          "-23.1",
+          "44.22"
+        ],
+        [
+          "21/04/2024",
+          "P214488006",
+          "AED to USD",
+          "5,000",
+          "5,044.22"
+        ],
+        [
+          "26/04/2024",
+          "P015028007",
+          "To Efroyim Hecht Ltd",
+          "-5,000",
+          "44.22"
+        ],
+        [
+          "26/04/2024",
+          "P015028092",
+          "Swift International Transaction Fee",
+          "-23.1",
+          "21.12"
+        ]
+      ],
+      "pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "title": "",
+      "columns": [
+        "Date",
+        "Ref. Number",
+        "Description",
+        "Amount (Incl. VAT)",
+        "Balance (EUR)"
+      ],
+      "rows": [
+        [
+          "26/04/2024",
+          "P215067031",
+          "EUR to GBP",
+          "-26.67",
+          "0"
+        ]
+      ],
+      "pages": [
+        7
+      ]
+    }
+  ],
+  "validation": []
+}
